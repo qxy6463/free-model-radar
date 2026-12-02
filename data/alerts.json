@@ -1,6 +1,39 @@
 {
-  "generatedAt": "2026-12-02T09:30:03.803Z",
+  "generatedAt": "2026-12-02T09:43:29.612Z",
   "items": [
+    {
+      "id": "20261202-174305|scaledown/toolcall:free",
+      "at": "2026-12-02T17:43:05.0286635+08:00",
+      "type": "new",
+      "modelId": "scaledown/toolcall:free",
+      "name": "ScaleDown: Toolcall (free)",
+      "kindText": "官方免费层",
+      "score": 19.9,
+      "tier": "?",
+      "tierText": "OpenRouter 未提供智力基准",
+      "contextText": "1M",
+      "nominalText": "1M",
+      "tags": [
+        "标称百万上下文",
+        "工具调用",
+        "无可用上游",
+        "官方免费层"
+      ]
+    },
+    {
+      "id": "20261202-174305|particle-ai/particle-1:free",
+      "at": "2026-12-02T17:43:05.0286635+08:00",
+      "type": "removed",
+      "modelId": "particle-ai/particle-1:free",
+      "name": "particle-ai/particle-1:free",
+      "kindText": "",
+      "score": 0,
+      "tier": "",
+      "tierText": "",
+      "contextText": "",
+      "nominalText": "",
+      "tags": []
+    },
     {
       "id": "20261127-214304|inclusionai/ling-3.2-flash:free",
       "at": "2026-11-27T21:43:04.3191893+08:00",
