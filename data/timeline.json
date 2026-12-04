@@ -1,6 +1,26 @@
 {
-  "generatedAt": "2026-12-02T09:43:29.612Z",
+  "generatedAt": "2026-12-04T05:43:34.978Z",
   "items": [
+    {
+      "at": "2026-12-04T13:43:19.6650512+08:00",
+      "type": "removed",
+      "modelId": "recursive/flint-v1.0:free"
+    },
+    {
+      "at": "2026-12-04T13:43:19.6382489+08:00",
+      "type": "new",
+      "modelId": "particle-ai/particle-1:free"
+    },
+    {
+      "at": "2026-12-04T13:43:19.6382489+08:00",
+      "type": "new",
+      "modelId": "recursive/flint-v1.1:free"
+    },
+    {
+      "at": "2026-12-04T13:43:19.6382489+08:00",
+      "type": "new",
+      "modelId": "~recursive/flint-latest:free"
+    },
     {
       "at": "2026-12-02T17:43:15.4375959+08:00",
       "type": "removed",
