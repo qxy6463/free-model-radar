@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-05T09:30:03.168Z",
-  "checkedAt": "2026-12-05T15:43:05.0450184+08:00",
+  "generatedAt": "2026-12-05T15:43:28.977Z",
+  "checkedAt": "2026-12-05T23:43:05.5144940+08:00",
   "totalModels": 472,
   "freeCount": 14,
   "anchorsResolved": 5,
@@ -406,7 +406,7 @@
         "官方免费层"
       ],
       "upstreamCount": 1,
-      "uptime1d": 96.95,
+      "uptime1d": 97.06,
       "uptime30m": 100,
       "providers": [
         "Liquid"
@@ -559,8 +559,8 @@
         "自带推理",
         "官方免费层"
       ],
-      "upstreamCount": 12,
-      "uptime1d": 97.4,
+      "upstreamCount": 11,
+      "uptime1d": 99.97,
       "uptime30m": 100,
       "providers": [
         "BaseTen",
@@ -571,7 +571,6 @@
         "Io Net",
         "Nebius",
         "PrimaLabs",
-        "PrimeIntellect",
         "River",
         "Together",
         "Venice"
@@ -643,11 +642,10 @@
         "实际仅262K",
         "工具调用",
         "自带推理",
-        "可用性偏低",
         "官方免费层"
       ],
       "upstreamCount": 5,
-      "uptime1d": 91.33,
+      "uptime1d": 96.4,
       "uptime30m": 100,
       "providers": [
         "CoreWeave",
@@ -732,7 +730,7 @@
         "官方免费层"
       ],
       "upstreamCount": 8,
-      "uptime1d": 99.87,
+      "uptime1d": 100,
       "uptime30m": 100,
       "providers": [
         "BaseTen",
@@ -882,14 +880,13 @@
         "自带推理",
         "官方免费层"
       ],
-      "upstreamCount": 15,
-      "uptime1d": 99.77,
+      "upstreamCount": 14,
+      "uptime1d": 99.7,
       "uptime30m": 100,
       "providers": [
         "AkashML",
         "Cloudflare",
         "CoreWeave",
-        "Darkbloom",
         "DeepInfra",
         "Google",
         "Io Net",
@@ -904,7 +901,6 @@
         "bf16",
         "fp4",
         "fp8",
-        "int4",
         "unknown"
       ],
       "implicitCaching": true,
@@ -977,7 +973,7 @@
         "官方免费层"
       ],
       "upstreamCount": 15,
-      "uptime1d": 96.32,
+      "uptime1d": 98.12,
       "uptime30m": 100,
       "providers": [
         "Chutes",
