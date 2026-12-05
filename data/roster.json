@@ -1,8 +1,8 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-04T15:43:23.270Z",
-  "checkedAt": "2026-12-04T23:43:04.2294038+08:00",
-  "totalModels": 470,
+  "generatedAt": "2026-12-05T00:55:14.116Z",
+  "checkedAt": "2026-12-05T08:55:02.7548602+08:00",
+  "totalModels": 471,
   "freeCount": 13,
   "anchorsResolved": 5,
   "skippedNonText": [
@@ -50,14 +50,14 @@
         "value": null,
         "percentile": null,
         "axis": "智力",
-        "sampleSize": 114,
+        "sampleSize": 116,
         "above": null,
         "below": null,
         "frontierGap": null,
         "frontierPct": null,
         "dist": {
           "p50": 31,
-          "p75": 44,
+          "p75": 47,
           "p90": 57,
           "max": 65
         }
@@ -111,14 +111,14 @@
         "value": null,
         "percentile": null,
         "axis": "智力",
-        "sampleSize": 114,
+        "sampleSize": 116,
         "above": null,
         "below": null,
         "frontierGap": null,
         "frontierPct": null,
         "dist": {
           "p50": 31,
-          "p75": 44,
+          "p75": 47,
           "p90": 57,
           "max": 65
         }
@@ -172,14 +172,14 @@
         "value": null,
         "percentile": null,
         "axis": "智力",
-        "sampleSize": 114,
+        "sampleSize": 116,
         "above": null,
         "below": null,
         "frontierGap": null,
         "frontierPct": null,
         "dist": {
           "p50": 31,
-          "p75": 44,
+          "p75": 47,
           "p90": 57,
           "max": 65
         }
@@ -236,14 +236,14 @@
         "value": null,
         "percentile": null,
         "axis": "智力",
-        "sampleSize": 114,
+        "sampleSize": 116,
         "above": null,
         "below": null,
         "frontierGap": null,
         "frontierPct": null,
         "dist": {
           "p50": 31,
-          "p75": 44,
+          "p75": 47,
           "p90": 57,
           "max": 65
         }
@@ -293,12 +293,12 @@
       "tierText": "后 50%",
       "tierBasis": "intelligence_index",
       "tierBasisLabel": "智力",
-      "percentile": 15.8,
+      "percentile": 15.5,
       "benchRef": {
         "value": 6,
-        "percentile": 15.8,
+        "percentile": 15.5,
         "axis": "智力",
-        "sampleSize": 114,
+        "sampleSize": 116,
         "above": {
           "label": "Claude Sonnet 5.5",
           "value": 55,
@@ -309,7 +309,7 @@
         "frontierPct": 10,
         "dist": {
           "p50": 31,
-          "p75": 44,
+          "p75": 47,
           "p90": 57,
           "max": 65
         },
@@ -381,14 +381,14 @@
         "value": null,
         "percentile": null,
         "axis": "智力",
-        "sampleSize": 114,
+        "sampleSize": 116,
         "above": null,
         "below": null,
         "frontierGap": null,
         "frontierPct": null,
         "dist": {
           "p50": 31,
-          "p75": 44,
+          "p75": 47,
           "p90": 57,
           "max": 65
         }
@@ -446,12 +446,12 @@
       "tierText": "后 50%",
       "tierBasis": "intelligence_index",
       "tierBasisLabel": "智力",
-      "percentile": 27.2,
+      "percentile": 26.7,
       "benchRef": {
         "value": 14,
-        "percentile": 27.2,
+        "percentile": 26.7,
         "axis": "智力",
-        "sampleSize": 114,
+        "sampleSize": 116,
         "above": {
           "label": "Claude Sonnet 5.5",
           "value": 55,
@@ -462,7 +462,7 @@
         "frontierPct": 24,
         "dist": {
           "p50": 31,
-          "p75": 44,
+          "p75": 47,
           "p90": 57,
           "max": 65
         },
@@ -485,7 +485,7 @@
         "官方免费层"
       ],
       "upstreamCount": 12,
-      "uptime1d": 98.97,
+      "uptime1d": 98.18,
       "uptime30m": 100,
       "providers": [
         "BaseTen",
@@ -535,12 +535,12 @@
       "tierText": "后 50%",
       "tierBasis": "intelligence_index",
       "tierBasisLabel": "智力",
-      "percentile": 15.8,
+      "percentile": 15.5,
       "benchRef": {
         "value": 6,
-        "percentile": 15.8,
+        "percentile": 15.5,
         "axis": "智力",
-        "sampleSize": 114,
+        "sampleSize": 116,
         "above": {
           "label": "Claude Sonnet 5.5",
           "value": 55,
@@ -551,7 +551,7 @@
         "frontierPct": 10,
         "dist": {
           "p50": 31,
-          "p75": 44,
+          "p75": 47,
           "p90": 57,
           "max": 65
         },
@@ -572,7 +572,7 @@
         "官方免费层"
       ],
       "upstreamCount": 5,
-      "uptime1d": 90.79,
+      "uptime1d": 91.17,
       "uptime30m": 100,
       "providers": [
         "CoreWeave",
@@ -619,12 +619,12 @@
       "tierText": "后 50%",
       "tierBasis": "intelligence_index",
       "tierBasisLabel": "智力",
-      "percentile": 21.9,
+      "percentile": 21.6,
       "benchRef": {
         "value": 12,
-        "percentile": 21.9,
+        "percentile": 21.6,
         "axis": "智力",
-        "sampleSize": 114,
+        "sampleSize": 116,
         "above": {
           "label": "Claude Sonnet 5.5",
           "value": 55,
@@ -635,7 +635,7 @@
         "frontierPct": 20,
         "dist": {
           "p50": 31,
-          "p75": 44,
+          "p75": 47,
           "p90": 57,
           "max": 65
         },
@@ -657,7 +657,7 @@
         "官方免费层"
       ],
       "upstreamCount": 8,
-      "uptime1d": 99.78,
+      "uptime1d": 99.85,
       "uptime30m": 100,
       "providers": [
         "BaseTen",
@@ -709,14 +709,14 @@
         "value": null,
         "percentile": null,
         "axis": "智力",
-        "sampleSize": 114,
+        "sampleSize": 116,
         "above": null,
         "below": null,
         "frontierGap": null,
         "frontierPct": null,
         "dist": {
           "p50": 31,
-          "p75": 44,
+          "p75": 47,
           "p90": 57,
           "max": 65
         }
@@ -769,12 +769,12 @@
       "tierText": "后 50%",
       "tierBasis": "intelligence_index",
       "tierBasisLabel": "智力",
-      "percentile": 7,
+      "percentile": 6.9,
       "benchRef": {
         "value": 4,
-        "percentile": 7,
+        "percentile": 6.9,
         "axis": "智力",
-        "sampleSize": 114,
+        "sampleSize": 116,
         "above": {
           "label": "Claude Sonnet 5.5",
           "value": 55,
@@ -785,7 +785,7 @@
         "frontierPct": 7,
         "dist": {
           "p50": 31,
-          "p75": 44,
+          "p75": 47,
           "p90": 57,
           "max": 65
         },
@@ -808,7 +808,7 @@
         "官方免费层"
       ],
       "upstreamCount": 15,
-      "uptime1d": 99.97,
+      "uptime1d": 99.82,
       "uptime30m": 100,
       "providers": [
         "AkashML",
@@ -862,12 +862,12 @@
       "tierText": "后 50%",
       "tierBasis": "intelligence_index",
       "tierBasisLabel": "智力",
-      "percentile": 7,
+      "percentile": 6.9,
       "benchRef": {
         "value": 4,
-        "percentile": 7,
+        "percentile": 6.9,
         "axis": "智力",
-        "sampleSize": 114,
+        "sampleSize": 116,
         "above": {
           "label": "Claude Sonnet 5.5",
           "value": 55,
@@ -878,7 +878,7 @@
         "frontierPct": 7,
         "dist": {
           "p50": 31,
-          "p75": 44,
+          "p75": 47,
           "p90": 57,
           "max": 65
         },
@@ -899,11 +899,12 @@
         "结构化输出",
         "自带推理",
         "大参数",
+        "可用性偏低",
         "官方免费层"
       ],
       "upstreamCount": 15,
-      "uptime1d": 98.32,
-      "uptime30m": 99.78,
+      "uptime1d": 93.12,
+      "uptime30m": 93.33,
       "providers": [
         "Chutes",
         "CoreWeave",
@@ -915,7 +916,7 @@
         "NextBit",
         "Parasail",
         "PrimeIntellect",
-        "SambaNova",
+        "SiliconFlow",
         "Venice"
       ],
       "quantizations": [
@@ -957,14 +958,14 @@
         "value": null,
         "percentile": null,
         "axis": "智力",
-        "sampleSize": 114,
+        "sampleSize": 116,
         "above": null,
         "below": null,
         "frontierGap": null,
         "frontierPct": null,
         "dist": {
           "p50": 31,
-          "p75": 44,
+          "p75": 47,
           "p90": 57,
           "max": 65
         }

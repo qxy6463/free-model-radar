@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T15:43:23.270Z",
+  "generatedAt": "2026-12-05T00:55:14.116Z",
   "items": [
     {
       "id": "20261204-134304|~recursive/flint-latest:free",
@@ -401,34 +401,6 @@
       "type": "removed",
       "modelId": "nvidia/nemotron-3.5-content-safety:free",
       "name": "nvidia/nemotron-3.5-content-safety:free",
-      "kindText": "",
-      "score": 0,
-      "tier": "",
-      "tierText": "",
-      "contextText": "",
-      "nominalText": "",
-      "tags": []
-    },
-    {
-      "id": "20261105-081356|thinkingmachines/inkling-small:free",
-      "at": "2026-11-05T08:13:56.7533762+08:00",
-      "type": "removed",
-      "modelId": "thinkingmachines/inkling-small:free",
-      "name": "thinkingmachines/inkling-small:free",
-      "kindText": "",
-      "score": 0,
-      "tier": "",
-      "tierText": "",
-      "contextText": "",
-      "nominalText": "",
-      "tags": []
-    },
-    {
-      "id": "20261105-081356|thinkingmachines/inkling:free",
-      "at": "2026-11-05T08:13:56.7533762+08:00",
-      "type": "removed",
-      "modelId": "thinkingmachines/inkling:free",
-      "name": "thinkingmachines/inkling:free",
       "kindText": "",
       "score": 0,
       "tier": "",
