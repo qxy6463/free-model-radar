@@ -1,9 +1,9 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-05T00:55:14.116Z",
-  "checkedAt": "2026-12-05T08:55:02.7548602+08:00",
-  "totalModels": 471,
-  "freeCount": 13,
+  "generatedAt": "2026-12-05T01:43:30.719Z",
+  "checkedAt": "2026-12-05T09:43:08.4012871+08:00",
+  "totalModels": 472,
+  "freeCount": 14,
   "anchorsResolved": 5,
   "skippedNonText": [
     "google/lyria-3-pro-preview",
@@ -20,6 +20,81 @@
     "RpdWithCredits": 1000
   },
   "models": [
+    {
+      "id": "stealth/tinsel-alpha",
+      "name": "Tinsel Alpha",
+      "kind": "anonymous",
+      "kindText": "匿名模型",
+      "contextText": "1.05M",
+      "nominalText": "1.05M",
+      "effectiveContext": 1048576,
+      "nominalContext": 1048576,
+      "contextShrunk": false,
+      "maxOutputTokens": 943718,
+      "inputModalities": [
+        "text",
+        "image",
+        "video",
+        "file",
+        "audio"
+      ],
+      "reasoningEfforts": [
+        "max"
+      ],
+      "supportsTools": true,
+      "totalParamsB": null,
+      "activeParamsB": null,
+      "intelIndex": null,
+      "codingIndex": null,
+      "agenticIndex": null,
+      "tier": "?",
+      "tierText": "OpenRouter 未提供智力基准",
+      "tierBasis": null,
+      "tierBasisLabel": "",
+      "percentile": null,
+      "benchRef": {
+        "value": null,
+        "percentile": null,
+        "axis": "智力",
+        "sampleSize": 116,
+        "above": null,
+        "below": null,
+        "frontierGap": null,
+        "frontierPct": null,
+        "dist": {
+          "p50": 31,
+          "p75": 47,
+          "p90": 57,
+          "max": 65
+        }
+      },
+      "codingPercentile": null,
+      "agenticPercentile": null,
+      "score": 27.9,
+      "tags": [
+        "标称百万上下文",
+        "图片输入",
+        "音视频",
+        "实际长上下文",
+        "工具调用",
+        "结构化输出",
+        "推理档位",
+        "可调推理档",
+        "单上游",
+        "匿名模型"
+      ],
+      "upstreamCount": 1,
+      "uptime1d": 100,
+      "uptime30m": 100,
+      "providers": [
+        "Stealth"
+      ],
+      "quantizations": [
+        "unknown"
+      ],
+      "implicitCaching": false,
+      "modelCreatedAt": "2026-12-04"
+    },
     {
       "id": "~recursive/flint-latest:free",
       "name": "Recursive: Flint Latest (free)",

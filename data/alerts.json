@@ -1,6 +1,31 @@
 {
-  "generatedAt": "2026-12-05T00:55:14.116Z",
+  "generatedAt": "2026-12-05T01:43:30.719Z",
   "items": [
+    {
+      "id": "20261205-094308|stealth/tinsel-alpha",
+      "at": "2026-12-05T09:43:08.4012871+08:00",
+      "type": "new",
+      "modelId": "stealth/tinsel-alpha",
+      "name": "Tinsel Alpha",
+      "kindText": "匿名模型",
+      "score": 27.9,
+      "tier": "?",
+      "tierText": "OpenRouter 未提供智力基准",
+      "contextText": "1.05M",
+      "nominalText": "1.05M",
+      "tags": [
+        "标称百万上下文",
+        "图片输入",
+        "音视频",
+        "实际长上下文",
+        "工具调用",
+        "结构化输出",
+        "推理档位",
+        "可调推理档",
+        "单上游",
+        "匿名模型"
+      ]
+    },
     {
       "id": "20261204-134304|~recursive/flint-latest:free",
       "at": "2026-12-04T13:43:04.5278993+08:00",

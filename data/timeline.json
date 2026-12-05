@@ -1,6 +1,11 @@
 {
-  "generatedAt": "2026-12-05T00:55:14.116Z",
+  "generatedAt": "2026-12-05T01:43:30.719Z",
   "items": [
+    {
+      "at": "2026-12-05T09:43:13.1230024+08:00",
+      "type": "new",
+      "modelId": "stealth/tinsel-alpha"
+    },
     {
       "at": "2026-12-04T13:43:19.6650512+08:00",
       "type": "removed",
