@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T15:43:28.977Z",
+  "generatedAt": "2026-12-06T11:43:28.086Z",
   "items": [
     {
       "id": "20261205-094308|stealth/tinsel-alpha",
@@ -419,20 +419,6 @@
         "单上游",
         "官方免费层"
       ]
-    },
-    {
-      "id": "20261106-174304|nvidia/nemotron-3.5-content-safety:free",
-      "at": "2026-11-06T17:43:04.8435432+08:00",
-      "type": "removed",
-      "modelId": "nvidia/nemotron-3.5-content-safety:free",
-      "name": "nvidia/nemotron-3.5-content-safety:free",
-      "kindText": "",
-      "score": 0,
-      "tier": "",
-      "tierText": "",
-      "contextText": "",
-      "nominalText": "",
-      "tags": []
     }
   ]
 }

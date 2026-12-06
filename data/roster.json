@@ -1,8 +1,8 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-05T15:43:28.977Z",
-  "checkedAt": "2026-12-05T23:43:05.5144940+08:00",
-  "totalModels": 472,
+  "generatedAt": "2026-12-06T11:43:28.086Z",
+  "checkedAt": "2026-12-06T19:43:04.8418739+08:00",
+  "totalModels": 464,
   "freeCount": 14,
   "anchorsResolved": 5,
   "skippedNonText": [
@@ -406,7 +406,7 @@
         "官方免费层"
       ],
       "upstreamCount": 1,
-      "uptime1d": 97.06,
+      "uptime1d": 100,
       "uptime30m": 100,
       "providers": [
         "Liquid"
@@ -559,8 +559,8 @@
         "自带推理",
         "官方免费层"
       ],
-      "upstreamCount": 11,
-      "uptime1d": 99.97,
+      "upstreamCount": 12,
+      "uptime1d": 99.41,
       "uptime30m": 100,
       "providers": [
         "BaseTen",
@@ -571,6 +571,7 @@
         "Io Net",
         "Nebius",
         "PrimaLabs",
+        "PrimeIntellect",
         "River",
         "Together",
         "Venice"
@@ -645,7 +646,7 @@
         "官方免费层"
       ],
       "upstreamCount": 5,
-      "uptime1d": 96.4,
+      "uptime1d": 98.83,
       "uptime30m": 100,
       "providers": [
         "CoreWeave",
@@ -730,7 +731,7 @@
         "官方免费层"
       ],
       "upstreamCount": 8,
-      "uptime1d": 100,
+      "uptime1d": 99.94,
       "uptime30m": 100,
       "providers": [
         "BaseTen",
@@ -880,13 +881,14 @@
         "自带推理",
         "官方免费层"
       ],
-      "upstreamCount": 14,
-      "uptime1d": 99.7,
+      "upstreamCount": 15,
+      "uptime1d": 99.52,
       "uptime30m": 100,
       "providers": [
         "AkashML",
         "Cloudflare",
         "CoreWeave",
+        "Darkbloom",
         "DeepInfra",
         "Google",
         "Io Net",
@@ -901,6 +903,7 @@
         "bf16",
         "fp4",
         "fp8",
+        "int4",
         "unknown"
       ],
       "implicitCaching": true,
@@ -970,11 +973,12 @@
         "结构化输出",
         "自带推理",
         "大参数",
+        "可用性偏低",
         "官方免费层"
       ],
-      "upstreamCount": 15,
-      "uptime1d": 98.12,
-      "uptime30m": 100,
+      "upstreamCount": 17,
+      "uptime1d": 93.67,
+      "uptime30m": 99.79,
       "providers": [
         "Chutes",
         "CoreWeave",
@@ -982,11 +986,13 @@
         "DeepInfra",
         "Friendli",
         "KT",
+        "Makora",
         "Modal",
         "NextBit",
         "OpenInference",
         "Parasail",
         "PrimeIntellect",
+        "SiliconFlow",
         "Venice"
       ],
       "quantizations": [
