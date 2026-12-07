@@ -1,9 +1,9 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-07T01:43:13.208Z",
-  "checkedAt": "2026-12-07T09:43:04.5553882+08:00",
+  "generatedAt": "2026-12-07T03:43:10.447Z",
+  "checkedAt": "2026-12-07T11:43:04.5213087+08:00",
   "totalModels": 464,
-  "freeCount": 14,
+  "freeCount": 13,
   "anchorsResolved": 5,
   "skippedNonText": [
     "google/lyria-3-pro-preview",
@@ -275,73 +275,6 @@
       "quantizations": [],
       "implicitCaching": false,
       "modelCreatedAt": "2026-12-01"
-    },
-    {
-      "id": "baidu/ernie-5.5-flash-preview:free",
-      "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
-      "kind": "free-tier",
-      "kindText": "官方免费层",
-      "contextText": "1.02M",
-      "nominalText": "1.02M",
-      "effectiveContext": 1024000,
-      "nominalContext": 1024000,
-      "contextShrunk": false,
-      "maxOutputTokens": 921600,
-      "inputModalities": [
-        "text"
-      ],
-      "reasoningEfforts": [
-        "high",
-        "medium",
-        "low",
-        "none"
-      ],
-      "supportsTools": true,
-      "totalParamsB": null,
-      "activeParamsB": null,
-      "intelIndex": null,
-      "codingIndex": null,
-      "agenticIndex": null,
-      "tier": "?",
-      "tierText": "OpenRouter 未提供智力基准",
-      "tierBasis": null,
-      "tierBasisLabel": "",
-      "percentile": null,
-      "benchRef": {
-        "value": null,
-        "percentile": null,
-        "axis": "智力",
-        "sampleSize": 116,
-        "above": null,
-        "below": null,
-        "frontierGap": null,
-        "frontierPct": null,
-        "dist": {
-          "p50": 31,
-          "p75": 47,
-          "p90": 57,
-          "max": 65
-        }
-      },
-      "codingPercentile": null,
-      "agenticPercentile": null,
-      "score": 19.9,
-      "tags": [
-        "标称百万上下文",
-        "工具调用",
-        "结构化输出",
-        "推理档位",
-        "可调推理档",
-        "无可用上游",
-        "官方免费层"
-      ],
-      "upstreamCount": 0,
-      "uptime1d": null,
-      "uptime30m": null,
-      "providers": [],
-      "quantizations": [],
-      "implicitCaching": false,
-      "modelCreatedAt": "2026-11-11"
     },
     {
       "id": "liquid/lfm-3-1.7b:free",

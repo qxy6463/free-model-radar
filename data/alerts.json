@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-07T01:43:13.208Z",
+  "generatedAt": "2026-12-07T03:43:10.447Z",
   "items": [
+    {
+      "id": "20261207-114304|baidu/ernie-5.5-flash-preview:free",
+      "at": "2026-12-07T11:43:04.5213087+08:00",
+      "type": "removed",
+      "modelId": "baidu/ernie-5.5-flash-preview:free",
+      "name": "baidu/ernie-5.5-flash-preview:free",
+      "kindText": "",
+      "score": 0,
+      "tier": "",
+      "tierText": "",
+      "contextText": "",
+      "nominalText": "",
+      "tags": []
+    },
     {
       "id": "20261205-094308|stealth/tinsel-alpha",
       "at": "2026-12-05T09:43:08.4012871+08:00",
