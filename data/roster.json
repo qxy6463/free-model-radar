@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-07T09:43:19.224Z",
-  "checkedAt": "2026-12-07T17:43:04.5332132+08:00",
+  "generatedAt": "2026-12-07T13:43:31.518Z",
+  "checkedAt": "2026-12-07T21:43:04.4388444+08:00",
   "totalModels": 464,
   "freeCount": 13,
   "anchorsResolved": 5,
@@ -56,14 +56,14 @@
         "value": null,
         "percentile": null,
         "axis": "智力",
-        "sampleSize": 116,
+        "sampleSize": 118,
         "above": null,
         "below": null,
         "frontierGap": null,
         "frontierPct": null,
         "dist": {
           "p50": 31,
-          "p75": 47,
+          "p75": 44,
           "p90": 57,
           "max": 65
         }
@@ -125,14 +125,14 @@
         "value": null,
         "percentile": null,
         "axis": "智力",
-        "sampleSize": 116,
+        "sampleSize": 118,
         "above": null,
         "below": null,
         "frontierGap": null,
         "frontierPct": null,
         "dist": {
           "p50": 31,
-          "p75": 47,
+          "p75": 44,
           "p90": 57,
           "max": 65
         }
@@ -186,14 +186,14 @@
         "value": null,
         "percentile": null,
         "axis": "智力",
-        "sampleSize": 116,
+        "sampleSize": 118,
         "above": null,
         "below": null,
         "frontierGap": null,
         "frontierPct": null,
         "dist": {
           "p50": 31,
-          "p75": 47,
+          "p75": 44,
           "p90": 57,
           "max": 65
         }
@@ -247,14 +247,14 @@
         "value": null,
         "percentile": null,
         "axis": "智力",
-        "sampleSize": 116,
+        "sampleSize": 118,
         "above": null,
         "below": null,
         "frontierGap": null,
         "frontierPct": null,
         "dist": {
           "p50": 31,
-          "p75": 47,
+          "p75": 44,
           "p90": 57,
           "max": 65
         }
@@ -301,12 +301,12 @@
       "tierText": "后 50%",
       "tierBasis": "intelligence_index",
       "tierBasisLabel": "智力",
-      "percentile": 15.5,
+      "percentile": 15.3,
       "benchRef": {
         "value": 6,
-        "percentile": 15.5,
+        "percentile": 15.3,
         "axis": "智力",
-        "sampleSize": 116,
+        "sampleSize": 118,
         "above": {
           "label": "Claude Sonnet 5.5",
           "value": 55,
@@ -317,7 +317,7 @@
         "frontierPct": 10,
         "dist": {
           "p50": 31,
-          "p75": 47,
+          "p75": 44,
           "p90": 57,
           "max": 65
         },
@@ -389,14 +389,14 @@
         "value": null,
         "percentile": null,
         "axis": "智力",
-        "sampleSize": 116,
+        "sampleSize": 118,
         "above": null,
         "below": null,
         "frontierGap": null,
         "frontierPct": null,
         "dist": {
           "p50": 31,
-          "p75": 47,
+          "p75": 44,
           "p90": 57,
           "max": 65
         }
@@ -454,12 +454,12 @@
       "tierText": "后 50%",
       "tierBasis": "intelligence_index",
       "tierBasisLabel": "智力",
-      "percentile": 26.7,
+      "percentile": 26.3,
       "benchRef": {
         "value": 14,
-        "percentile": 26.7,
+        "percentile": 26.3,
         "axis": "智力",
-        "sampleSize": 116,
+        "sampleSize": 118,
         "above": {
           "label": "Claude Sonnet 5.5",
           "value": 55,
@@ -470,7 +470,7 @@
         "frontierPct": 24,
         "dist": {
           "p50": 31,
-          "p75": 47,
+          "p75": 44,
           "p90": 57,
           "max": 65
         },
@@ -542,12 +542,12 @@
       "tierText": "后 50%",
       "tierBasis": "intelligence_index",
       "tierBasisLabel": "智力",
-      "percentile": 15.5,
+      "percentile": 15.3,
       "benchRef": {
         "value": 6,
-        "percentile": 15.5,
+        "percentile": 15.3,
         "axis": "智力",
-        "sampleSize": 116,
+        "sampleSize": 118,
         "above": {
           "label": "Claude Sonnet 5.5",
           "value": 55,
@@ -558,7 +558,7 @@
         "frontierPct": 10,
         "dist": {
           "p50": 31,
-          "p75": 47,
+          "p75": 44,
           "p90": 57,
           "max": 65
         },
@@ -625,12 +625,12 @@
       "tierText": "后 50%",
       "tierBasis": "intelligence_index",
       "tierBasisLabel": "智力",
-      "percentile": 21.6,
+      "percentile": 21.2,
       "benchRef": {
         "value": 12,
-        "percentile": 21.6,
+        "percentile": 21.2,
         "axis": "智力",
-        "sampleSize": 116,
+        "sampleSize": 118,
         "above": {
           "label": "Claude Sonnet 5.5",
           "value": 55,
@@ -641,7 +641,7 @@
         "frontierPct": 20,
         "dist": {
           "p50": 31,
-          "p75": 47,
+          "p75": 44,
           "p90": 57,
           "max": 65
         },
@@ -715,14 +715,14 @@
         "value": null,
         "percentile": null,
         "axis": "智力",
-        "sampleSize": 116,
+        "sampleSize": 118,
         "above": null,
         "below": null,
         "frontierGap": null,
         "frontierPct": null,
         "dist": {
           "p50": 31,
-          "p75": 47,
+          "p75": 44,
           "p90": 57,
           "max": 65
         }
@@ -775,12 +775,12 @@
       "tierText": "后 50%",
       "tierBasis": "intelligence_index",
       "tierBasisLabel": "智力",
-      "percentile": 6.9,
+      "percentile": 6.8,
       "benchRef": {
         "value": 4,
-        "percentile": 6.9,
+        "percentile": 6.8,
         "axis": "智力",
-        "sampleSize": 116,
+        "sampleSize": 118,
         "above": {
           "label": "Claude Sonnet 5.5",
           "value": 55,
@@ -791,7 +791,7 @@
         "frontierPct": 7,
         "dist": {
           "p50": 31,
-          "p75": 47,
+          "p75": 44,
           "p90": 57,
           "max": 65
         },
@@ -868,12 +868,12 @@
       "tierText": "后 50%",
       "tierBasis": "intelligence_index",
       "tierBasisLabel": "智力",
-      "percentile": 6.9,
+      "percentile": 6.8,
       "benchRef": {
         "value": 4,
-        "percentile": 6.9,
+        "percentile": 6.8,
         "axis": "智力",
-        "sampleSize": 116,
+        "sampleSize": 118,
         "above": {
           "label": "Claude Sonnet 5.5",
           "value": 55,
@@ -884,7 +884,7 @@
         "frontierPct": 7,
         "dist": {
           "p50": 31,
-          "p75": 47,
+          "p75": 44,
           "p90": 57,
           "max": 65
         },
@@ -967,14 +967,14 @@
         "value": null,
         "percentile": null,
         "axis": "智力",
-        "sampleSize": 116,
+        "sampleSize": 118,
         "above": null,
         "below": null,
         "frontierGap": null,
         "frontierPct": null,
         "dist": {
           "p50": 31,
-          "p75": 47,
+          "p75": 44,
           "p90": 57,
           "max": 65
         }
