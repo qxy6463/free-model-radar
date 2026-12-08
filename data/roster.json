@@ -1,8 +1,8 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-07T23:24:31.630Z",
-  "checkedAt": "2026-12-08T07:24:23.9417530+08:00",
-  "totalModels": 470,
+  "generatedAt": "2026-12-08T05:43:36.237Z",
+  "checkedAt": "2026-12-08T13:43:04.6517244+08:00",
+  "totalModels": 471,
   "freeCount": 13,
   "anchorsResolved": 5,
   "skippedNonText": [
@@ -339,8 +339,8 @@
         "官方免费层"
       ],
       "upstreamCount": 1,
-      "uptime1d": 99.86,
-      "uptime30m": 96.3,
+      "uptime1d": 99.87,
+      "uptime30m": null,
       "providers": [
         "Liquid"
       ],
@@ -492,8 +492,8 @@
         "自带推理",
         "官方免费层"
       ],
-      "upstreamCount": 10,
-      "uptime1d": 99.8,
+      "upstreamCount": 11,
+      "uptime1d": 99.44,
       "uptime30m": 100,
       "providers": [
         "BaseTen",
@@ -504,6 +504,7 @@
         "Io Net",
         "Nebius",
         "PrimaLabs",
+        "PrimeIntellect",
         "River",
         "Together"
       ],
@@ -521,11 +522,11 @@
       "name": "NVIDIA: Nemotron 3.5 Lightning (free)",
       "kind": "free-tier",
       "kindText": "官方免费层",
-      "contextText": "262K",
+      "contextText": "1.05M",
       "nominalText": "1M",
-      "effectiveContext": 262144,
+      "effectiveContext": 1048576,
       "nominalContext": 1000000,
-      "contextShrunk": true,
+      "contextShrunk": false,
       "maxOutputTokens": 65536,
       "inputModalities": [
         "text"
@@ -568,25 +569,27 @@
       },
       "codingPercentile": null,
       "agenticPercentile": null,
-      "score": 22.2,
+      "score": 23.7,
       "tags": [
         "标称百万上下文",
-        "实际仅262K",
+        "实际长上下文",
         "工具调用",
         "自带推理",
         "官方免费层"
       ],
-      "upstreamCount": 4,
-      "uptime1d": 99.87,
+      "upstreamCount": 5,
+      "uptime1d": 99.84,
       "uptime30m": 100,
       "providers": [
         "CoreWeave",
         "Darkbloom",
         "DeepInfra",
-        "Fireworks"
+        "Fireworks",
+        "ModelRun"
       ],
       "quantizations": [
         "bf16",
+        "fp4",
         "int4",
         "unknown"
       ],
@@ -660,7 +663,7 @@
         "官方免费层"
       ],
       "upstreamCount": 6,
-      "uptime1d": 99.93,
+      "uptime1d": 99.79,
       "uptime30m": 100,
       "providers": [
         "BaseTen",
@@ -806,12 +809,11 @@
         "自带推理",
         "官方免费层"
       ],
-      "upstreamCount": 15,
-      "uptime1d": 99.71,
+      "upstreamCount": 14,
+      "uptime1d": 99.92,
       "uptime30m": 100,
       "providers": [
         "AkashML",
-        "Chutes",
         "Cloudflare",
         "CoreWeave",
         "Darkbloom",
@@ -901,9 +903,9 @@
         "可用性偏低",
         "官方免费层"
       ],
-      "upstreamCount": 17,
-      "uptime1d": 92.58,
-      "uptime30m": 98.54,
+      "upstreamCount": 18,
+      "uptime1d": 93.19,
+      "uptime30m": 100,
       "providers": [
         "Chutes",
         "CoreWeave",
@@ -913,6 +915,7 @@
         "KT",
         "Makora",
         "Modal",
+        "ModelRun",
         "NextBit",
         "OpenInference",
         "Parasail",
