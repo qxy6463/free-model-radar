@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-09T00:36:13.337Z",
-  "checkedAt": "2026-12-09T08:35:25.4523020+08:00",
+  "generatedAt": "2026-12-09T07:43:33.250Z",
+  "checkedAt": "2026-12-09T15:43:04.6767843+08:00",
   "totalModels": 476,
   "freeCount": 13,
   "anchorsResolved": 5,
@@ -492,9 +492,9 @@
         "自带推理",
         "官方免费层"
       ],
-      "upstreamCount": 11,
-      "uptime1d": 99.08,
-      "uptime30m": 99.43,
+      "upstreamCount": 10,
+      "uptime1d": 99.72,
+      "uptime30m": 100,
       "providers": [
         "BaseTen",
         "CoreWeave",
@@ -504,7 +504,6 @@
         "Io Net",
         "Nebius",
         "PrimaLabs",
-        "PrimeIntellect",
         "River",
         "Together"
       ],
@@ -578,7 +577,7 @@
         "官方免费层"
       ],
       "upstreamCount": 5,
-      "uptime1d": 99.9,
+      "uptime1d": 99.94,
       "uptime30m": 100,
       "providers": [
         "CoreWeave",
@@ -662,12 +661,13 @@
         "大参数",
         "官方免费层"
       ],
-      "upstreamCount": 5,
-      "uptime1d": 99.97,
+      "upstreamCount": 6,
+      "uptime1d": 99.62,
       "uptime30m": 100,
       "providers": [
         "BaseTen",
         "DeepInfra",
+        "Fireworks",
         "KT"
       ],
       "quantizations": [
@@ -808,11 +808,12 @@
         "自带推理",
         "官方免费层"
       ],
-      "upstreamCount": 14,
-      "uptime1d": 99.29,
+      "upstreamCount": 15,
+      "uptime1d": 98.92,
       "uptime30m": 100,
       "providers": [
         "AkashML",
+        "Chutes",
         "Cloudflare",
         "CoreWeave",
         "Darkbloom",
@@ -902,8 +903,8 @@
         "官方免费层"
       ],
       "upstreamCount": 18,
-      "uptime1d": 98.43,
-      "uptime30m": 100,
+      "uptime1d": 98.68,
+      "uptime30m": 99.72,
       "providers": [
         "Chutes",
         "CoreWeave",
