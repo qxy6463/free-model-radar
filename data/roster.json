@@ -1,8 +1,8 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-09T09:30:03.094Z",
-  "checkedAt": "2026-12-09T15:43:04.6767843+08:00",
-  "totalModels": 476,
+  "generatedAt": "2026-12-09T13:44:39.928Z",
+  "checkedAt": "2026-12-09T21:43:04.9509386+08:00",
+  "totalModels": 475,
   "freeCount": 13,
   "anchorsResolved": 5,
   "skippedNonText": [
@@ -61,7 +61,7 @@
         "value": null,
         "percentile": null,
         "axis": "智力",
-        "sampleSize": 125,
+        "sampleSize": 126,
         "above": null,
         "below": null,
         "frontierGap": null,
@@ -125,7 +125,7 @@
         "value": null,
         "percentile": null,
         "axis": "智力",
-        "sampleSize": 125,
+        "sampleSize": 126,
         "above": null,
         "below": null,
         "frontierGap": null,
@@ -186,7 +186,7 @@
         "value": null,
         "percentile": null,
         "axis": "智力",
-        "sampleSize": 125,
+        "sampleSize": 126,
         "above": null,
         "below": null,
         "frontierGap": null,
@@ -247,7 +247,7 @@
         "value": null,
         "percentile": null,
         "axis": "智力",
-        "sampleSize": 125,
+        "sampleSize": 126,
         "above": null,
         "below": null,
         "frontierGap": null,
@@ -301,12 +301,12 @@
       "tierText": "后 50%",
       "tierBasis": "intelligence_index",
       "tierBasisLabel": "智力",
-      "percentile": 16,
+      "percentile": 15.9,
       "benchRef": {
         "value": 6,
-        "percentile": 16,
+        "percentile": 15.9,
         "axis": "智力",
-        "sampleSize": 125,
+        "sampleSize": 126,
         "above": {
           "label": "Claude Sonnet 5.5",
           "value": 55,
@@ -331,23 +331,18 @@
       "score": 22.2,
       "tags": [
         "标称长上下文",
-        "实际长上下文",
         "工具调用",
         "结构化输出",
         "自带推理",
-        "单上游",
+        "无可用上游",
         "官方免费层"
       ],
-      "upstreamCount": 1,
-      "uptime1d": 100,
-      "uptime30m": 100,
-      "providers": [
-        "Liquid"
-      ],
-      "quantizations": [
-        "unknown"
-      ],
-      "implicitCaching": true,
+      "upstreamCount": 0,
+      "uptime1d": null,
+      "uptime30m": null,
+      "providers": [],
+      "quantizations": [],
+      "implicitCaching": false,
       "modelCreatedAt": "2026-11-07"
     },
     {
@@ -389,7 +384,7 @@
         "value": null,
         "percentile": null,
         "axis": "智力",
-        "sampleSize": 125,
+        "sampleSize": 126,
         "above": null,
         "below": null,
         "frontierGap": null,
@@ -454,12 +449,12 @@
       "tierText": "后 50%",
       "tierBasis": "intelligence_index",
       "tierBasisLabel": "智力",
-      "percentile": 26.4,
+      "percentile": 26.2,
       "benchRef": {
         "value": 14,
-        "percentile": 26.4,
+        "percentile": 26.2,
         "axis": "智力",
-        "sampleSize": 125,
+        "sampleSize": 126,
         "above": {
           "label": "Claude Sonnet 5.5",
           "value": 55,
@@ -493,7 +488,7 @@
         "官方免费层"
       ],
       "upstreamCount": 10,
-      "uptime1d": 99.72,
+      "uptime1d": 99.97,
       "uptime30m": 100,
       "providers": [
         "BaseTen",
@@ -541,12 +536,12 @@
       "tierText": "后 50%",
       "tierBasis": "intelligence_index",
       "tierBasisLabel": "智力",
-      "percentile": 16,
+      "percentile": 15.9,
       "benchRef": {
         "value": 6,
-        "percentile": 16,
+        "percentile": 15.9,
         "axis": "智力",
-        "sampleSize": 125,
+        "sampleSize": 126,
         "above": {
           "label": "Claude Sonnet 5.5",
           "value": 55,
@@ -624,12 +619,12 @@
       "tierText": "后 50%",
       "tierBasis": "intelligence_index",
       "tierBasisLabel": "智力",
-      "percentile": 21.6,
+      "percentile": 21.4,
       "benchRef": {
         "value": 12,
-        "percentile": 21.6,
+        "percentile": 21.4,
         "axis": "智力",
-        "sampleSize": 125,
+        "sampleSize": 126,
         "above": {
           "label": "Claude Sonnet 5.5",
           "value": 55,
@@ -662,7 +657,7 @@
         "官方免费层"
       ],
       "upstreamCount": 6,
-      "uptime1d": 99.62,
+      "uptime1d": 99.67,
       "uptime30m": 100,
       "providers": [
         "BaseTen",
@@ -710,7 +705,7 @@
         "value": null,
         "percentile": null,
         "axis": "智力",
-        "sampleSize": 125,
+        "sampleSize": 126,
         "above": null,
         "below": null,
         "frontierGap": null,
@@ -770,12 +765,12 @@
       "tierText": "后 50%",
       "tierBasis": "intelligence_index",
       "tierBasisLabel": "智力",
-      "percentile": 8,
+      "percentile": 7.9,
       "benchRef": {
         "value": 4,
-        "percentile": 8,
+        "percentile": 7.9,
         "axis": "智力",
-        "sampleSize": 125,
+        "sampleSize": 126,
         "above": {
           "label": "Claude Sonnet 5.5",
           "value": 55,
@@ -808,14 +803,12 @@
         "自带推理",
         "官方免费层"
       ],
-      "upstreamCount": 15,
-      "uptime1d": 98.92,
-      "uptime30m": 100,
+      "upstreamCount": 12,
+      "uptime1d": 99.33,
+      "uptime30m": 99.72,
       "providers": [
         "AkashML",
-        "Chutes",
         "Cloudflare",
-        "CoreWeave",
         "Darkbloom",
         "DeepInfra",
         "Google",
@@ -823,8 +816,7 @@
         "Makora",
         "NextBit",
         "Parasail",
-        "PrimeIntellect",
-        "SiliconFlow"
+        "PrimeIntellect"
       ],
       "quantizations": [
         "bf16",
@@ -863,12 +855,12 @@
       "tierText": "后 50%",
       "tierBasis": "intelligence_index",
       "tierBasisLabel": "智力",
-      "percentile": 8,
+      "percentile": 7.9,
       "benchRef": {
         "value": 4,
-        "percentile": 8,
+        "percentile": 7.9,
         "axis": "智力",
-        "sampleSize": 125,
+        "sampleSize": 126,
         "above": {
           "label": "Claude Sonnet 5.5",
           "value": 55,
@@ -902,9 +894,9 @@
         "大参数",
         "官方免费层"
       ],
-      "upstreamCount": 18,
-      "uptime1d": 98.68,
-      "uptime30m": 99.72,
+      "upstreamCount": 17,
+      "uptime1d": 99.91,
+      "uptime30m": 100,
       "providers": [
         "Chutes",
         "CoreWeave",
@@ -919,7 +911,6 @@
         "OpenInference",
         "Parasail",
         "PrimeIntellect",
-        "SambaNova",
         "SiliconFlow"
       ],
       "quantizations": [
@@ -962,7 +953,7 @@
         "value": null,
         "percentile": null,
         "axis": "智力",
-        "sampleSize": 125,
+        "sampleSize": 126,
         "above": null,
         "below": null,
         "frontierGap": null,
