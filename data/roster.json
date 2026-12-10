@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-09T13:44:39.928Z",
-  "checkedAt": "2026-12-09T21:43:04.9509386+08:00",
+  "generatedAt": "2026-12-10T00:25:16.607Z",
+  "checkedAt": "2026-12-10T08:25:04.1525718+08:00",
   "totalModels": 475,
   "freeCount": 13,
   "anchorsResolved": 5,
@@ -331,18 +331,24 @@
       "score": 22.2,
       "tags": [
         "标称长上下文",
+        "实际长上下文",
         "工具调用",
         "结构化输出",
         "自带推理",
-        "无可用上游",
+        "可用性偏低",
+        "单上游",
         "官方免费层"
       ],
-      "upstreamCount": 0,
-      "uptime1d": null,
-      "uptime30m": null,
-      "providers": [],
-      "quantizations": [],
-      "implicitCaching": false,
+      "upstreamCount": 1,
+      "uptime1d": 84.96,
+      "uptime30m": 100,
+      "providers": [
+        "Liquid"
+      ],
+      "quantizations": [
+        "unknown"
+      ],
+      "implicitCaching": true,
       "modelCreatedAt": "2026-11-07"
     },
     {
@@ -488,7 +494,7 @@
         "官方免费层"
       ],
       "upstreamCount": 10,
-      "uptime1d": 99.97,
+      "uptime1d": 99.96,
       "uptime30m": 100,
       "providers": [
         "BaseTen",
@@ -571,8 +577,8 @@
         "自带推理",
         "官方免费层"
       ],
-      "upstreamCount": 5,
-      "uptime1d": 99.94,
+      "upstreamCount": 6,
+      "uptime1d": 99.71,
       "uptime30m": 100,
       "providers": [
         "CoreWeave",
@@ -656,8 +662,8 @@
         "大参数",
         "官方免费层"
       ],
-      "upstreamCount": 6,
-      "uptime1d": 99.67,
+      "upstreamCount": 7,
+      "uptime1d": 99.81,
       "uptime30m": 100,
       "providers": [
         "BaseTen",
@@ -803,12 +809,14 @@
         "自带推理",
         "官方免费层"
       ],
-      "upstreamCount": 12,
-      "uptime1d": 99.33,
-      "uptime30m": 99.72,
+      "upstreamCount": 15,
+      "uptime1d": 98.93,
+      "uptime30m": 100,
       "providers": [
         "AkashML",
+        "Chutes",
         "Cloudflare",
+        "CoreWeave",
         "Darkbloom",
         "DeepInfra",
         "Google",
@@ -816,7 +824,8 @@
         "Makora",
         "NextBit",
         "Parasail",
-        "PrimeIntellect"
+        "PrimeIntellect",
+        "SiliconFlow"
       ],
       "quantizations": [
         "bf16",
@@ -894,10 +903,11 @@
         "大参数",
         "官方免费层"
       ],
-      "upstreamCount": 17,
-      "uptime1d": 99.91,
+      "upstreamCount": 18,
+      "uptime1d": 99.89,
       "uptime30m": 100,
       "providers": [
+        "AkashML",
         "Chutes",
         "CoreWeave",
         "Crusoe",
