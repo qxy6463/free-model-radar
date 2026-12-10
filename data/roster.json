@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-10T09:30:03.485Z",
-  "checkedAt": "2026-12-10T15:43:04.6259648+08:00",
+  "generatedAt": "2026-12-10T13:43:15.929Z",
+  "checkedAt": "2026-12-10T21:43:05.4945509+08:00",
   "totalModels": 474,
   "freeCount": 12,
   "anchorsResolved": 5,
@@ -335,12 +335,11 @@
         "工具调用",
         "结构化输出",
         "自带推理",
-        "可用性偏低",
         "单上游",
         "官方免费层"
       ],
       "upstreamCount": 1,
-      "uptime1d": 84.29,
+      "uptime1d": 97.22,
       "uptime30m": 100,
       "providers": [
         "Liquid"
@@ -417,7 +416,7 @@
         "官方免费层"
       ],
       "upstreamCount": 10,
-      "uptime1d": 99.96,
+      "uptime1d": 99.91,
       "uptime30m": 100,
       "providers": [
         "BaseTen",
@@ -501,7 +500,7 @@
         "官方免费层"
       ],
       "upstreamCount": 6,
-      "uptime1d": 99.66,
+      "uptime1d": 99.81,
       "uptime30m": 100,
       "providers": [
         "CoreWeave",
@@ -733,7 +732,7 @@
         "官方免费层"
       ],
       "upstreamCount": 14,
-      "uptime1d": 98.99,
+      "uptime1d": 99.46,
       "uptime30m": 100,
       "providers": [
         "AkashML",
@@ -826,9 +825,9 @@
         "大参数",
         "官方免费层"
       ],
-      "upstreamCount": 17,
-      "uptime1d": 99.92,
-      "uptime30m": 99.8,
+      "upstreamCount": 16,
+      "uptime1d": 99.94,
+      "uptime30m": 100,
       "providers": [
         "AkashML",
         "Chutes",
@@ -838,7 +837,6 @@
         "Friendli",
         "KT",
         "Makora",
-        "Modal",
         "ModelRun",
         "NextBit",
         "OpenInference",
