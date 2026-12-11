@@ -1,8 +1,8 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-11T09:43:12.204Z",
-  "checkedAt": "2026-12-11T17:43:05.0708567+08:00",
-  "totalModels": 473,
+  "generatedAt": "2026-12-11T13:43:26.117Z",
+  "checkedAt": "2026-12-11T21:43:05.7357172+08:00",
+  "totalModels": 464,
   "freeCount": 12,
   "anchorsResolved": 5,
   "skippedNonText": [
@@ -339,7 +339,7 @@
         "官方免费层"
       ],
       "upstreamCount": 1,
-      "uptime1d": 99.67,
+      "uptime1d": 99.26,
       "uptime30m": null,
       "providers": [
         "Liquid"
@@ -416,7 +416,7 @@
         "官方免费层"
       ],
       "upstreamCount": 10,
-      "uptime1d": 99.75,
+      "uptime1d": 99.51,
       "uptime30m": 100,
       "providers": [
         "BaseTen",
@@ -500,8 +500,8 @@
         "官方免费层"
       ],
       "upstreamCount": 6,
-      "uptime1d": 99.69,
-      "uptime30m": 98.33,
+      "uptime1d": 99.5,
+      "uptime30m": 100,
       "providers": [
         "CoreWeave",
         "Darkbloom",
@@ -585,7 +585,7 @@
         "官方免费层"
       ],
       "upstreamCount": 7,
-      "uptime1d": 96.2,
+      "uptime1d": 96.82,
       "uptime30m": 100,
       "providers": [
         "BaseTen",
@@ -731,13 +731,12 @@
         "自带推理",
         "官方免费层"
       ],
-      "upstreamCount": 14,
-      "uptime1d": 99.68,
-      "uptime30m": 99.76,
+      "upstreamCount": 13,
+      "uptime1d": 99.48,
+      "uptime30m": 100,
       "providers": [
         "AkashML",
         "Amazon Bedrock",
-        "Chutes",
         "Cloudflare",
         "CoreWeave",
         "Darkbloom",
@@ -824,10 +823,11 @@
         "结构化输出",
         "自带推理",
         "大参数",
+        "可用性偏低",
         "官方免费层"
       ],
       "upstreamCount": 20,
-      "uptime1d": 99.04,
+      "uptime1d": 94.2,
       "uptime30m": 100,
       "providers": [
         "AkashML",
