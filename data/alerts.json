@@ -1,6 +1,50 @@
 {
-  "generatedAt": "2026-12-14T09:30:02.569Z",
+  "generatedAt": "2026-12-14T17:38:08.275Z",
   "items": [
+    {
+      "id": "20261215-013745|~z-ai/glm-latest:free",
+      "at": "2026-12-15T01:37:45.6411531+08:00",
+      "type": "new",
+      "modelId": "~z-ai/glm-latest:free",
+      "name": "Z.ai: GLM Latest (free)",
+      "kindText": "官方免费层",
+      "score": 19.9,
+      "tier": "?",
+      "tierText": "OpenRouter 未提供智力基准",
+      "contextText": "1.05M",
+      "nominalText": "1.05M",
+      "tags": [
+        "标称百万上下文",
+        "工具调用",
+        "结构化输出",
+        "推理档位",
+        "可调推理档",
+        "无可用上游",
+        "官方免费层"
+      ]
+    },
+    {
+      "id": "20261215-013745|z-ai/glm-5.3:free",
+      "at": "2026-12-15T01:37:45.6411531+08:00",
+      "type": "new",
+      "modelId": "z-ai/glm-5.3:free",
+      "name": "Z.ai: GLM 5.3 (free)",
+      "kindText": "官方免费层",
+      "score": 40.3,
+      "tier": "Q3",
+      "tierText": "前 50%",
+      "contextText": "1.05M",
+      "nominalText": "1.05M",
+      "tags": [
+        "标称百万上下文",
+        "实际长上下文",
+        "工具调用",
+        "结构化输出",
+        "推理档位",
+        "可调推理档",
+        "官方免费层"
+      ]
+    },
     {
       "id": "20261210-114304|particle-ai/particle-1:free",
       "at": "2026-12-10T11:43:04.9141850+08:00",
