@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-14T17:38:08.275Z",
-  "checkedAt": "2026-12-15T01:37:45.6411531+08:00",
+  "generatedAt": "2026-12-15T01:43:11.466Z",
+  "checkedAt": "2026-12-15T09:43:02.2846387+08:00",
   "totalModels": 469,
   "freeCount": 14,
   "anchorsResolved": 5,
@@ -416,7 +416,7 @@
         "官方免费层"
       ],
       "upstreamCount": 10,
-      "uptime1d": 99.91,
+      "uptime1d": 99.97,
       "uptime30m": 100,
       "providers": [
         "BaseTen",
@@ -571,8 +571,8 @@
         "可调推理档",
         "官方免费层"
       ],
-      "upstreamCount": 50,
-      "uptime1d": 99.45,
+      "upstreamCount": 49,
+      "uptime1d": 99.28,
       "uptime30m": 100,
       "providers": [
         "AkashML",
@@ -596,7 +596,7 @@
         "Mistral",
         "Modal",
         "ModelRun",
-        "Nex AGI",
+        "Nebius",
         "Parasail",
         "Pearl Research",
         "Reka",
@@ -911,7 +911,7 @@
         "官方免费层"
       ],
       "upstreamCount": 14,
-      "uptime1d": 99.97,
+      "uptime1d": 99.92,
       "uptime30m": 100,
       "providers": [
         "AkashML",
@@ -1005,8 +1005,8 @@
         "大参数",
         "官方免费层"
       ],
-      "upstreamCount": 21,
-      "uptime1d": 99.18,
+      "upstreamCount": 22,
+      "uptime1d": 99.27,
       "uptime30m": 100,
       "providers": [
         "AkashML",
