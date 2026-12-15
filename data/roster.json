@@ -1,8 +1,8 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-15T01:43:11.466Z",
-  "checkedAt": "2026-12-15T09:43:02.2846387+08:00",
-  "totalModels": 469,
+  "generatedAt": "2026-12-15T07:43:17.732Z",
+  "checkedAt": "2026-12-15T15:43:05.6818192+08:00",
+  "totalModels": 470,
   "freeCount": 14,
   "anchorsResolved": 5,
   "skippedNonText": [
@@ -571,9 +571,9 @@
         "可调推理档",
         "官方免费层"
       ],
-      "upstreamCount": 49,
-      "uptime1d": 99.28,
-      "uptime30m": 100,
+      "upstreamCount": 51,
+      "uptime1d": 99.12,
+      "uptime30m": 99.92,
       "providers": [
         "AkashML",
         "Alibaba",
@@ -597,6 +597,7 @@
         "Modal",
         "ModelRun",
         "Nebius",
+        "Nex AGI",
         "Parasail",
         "Pearl Research",
         "Reka",
@@ -679,7 +680,7 @@
         "官方免费层"
       ],
       "upstreamCount": 6,
-      "uptime1d": 99.93,
+      "uptime1d": 99.33,
       "uptime30m": 100,
       "providers": [
         "CoreWeave",
@@ -764,7 +765,7 @@
         "官方免费层"
       ],
       "upstreamCount": 7,
-      "uptime1d": 99.93,
+      "uptime1d": 99.95,
       "uptime30m": 100,
       "providers": [
         "BaseTen",
@@ -912,7 +913,7 @@
       ],
       "upstreamCount": 14,
       "uptime1d": 99.92,
-      "uptime30m": 100,
+      "uptime30m": 99.71,
       "providers": [
         "AkashML",
         "Amazon Bedrock",
@@ -1005,11 +1006,10 @@
         "大参数",
         "官方免费层"
       ],
-      "upstreamCount": 22,
-      "uptime1d": 99.27,
+      "upstreamCount": 20,
+      "uptime1d": 99.35,
       "uptime30m": 100,
       "providers": [
-        "AkashML",
         "Amazon Bedrock",
         "Chutes",
         "CoreWeave",
@@ -1018,7 +1018,6 @@
         "Friendli",
         "Inferact vLLM",
         "KT",
-        "Makora",
         "Modal",
         "ModelRun",
         "NextBit",
