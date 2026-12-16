@@ -1,9 +1,9 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-16T09:30:03.193Z",
-  "checkedAt": "2026-12-16T13:43:04.7149945+08:00",
+  "generatedAt": "2026-12-16T09:43:16.390Z",
+  "checkedAt": "2026-12-16T17:43:04.9965171+08:00",
   "totalModels": 473,
-  "freeCount": 15,
+  "freeCount": 14,
   "anchorsResolved": 5,
   "skippedNonText": [
     "google/lyria-4",
@@ -78,81 +78,6 @@
       "quantizations": [],
       "implicitCaching": false,
       "modelCreatedAt": "2026-12-16"
-    },
-    {
-      "id": "meta/muse-ember-1.1:free",
-      "name": "Meta: Muse Ember 1.1 (free)",
-      "kind": "free-tier",
-      "kindText": "官方免费层",
-      "contextText": "1.05M",
-      "nominalText": "1.05M",
-      "effectiveContext": 1048576,
-      "nominalContext": 1048576,
-      "contextShrunk": false,
-      "maxOutputTokens": 524288,
-      "inputModalities": [
-        "text",
-        "image",
-        "video",
-        "file",
-        "audio"
-      ],
-      "reasoningEfforts": [
-        "max",
-        "xhigh",
-        "high",
-        "medium",
-        "low",
-        "minimal"
-      ],
-      "supportsTools": true,
-      "totalParamsB": null,
-      "activeParamsB": null,
-      "intelIndex": null,
-      "codingIndex": null,
-      "agenticIndex": null,
-      "tier": "?",
-      "tierText": "OpenRouter 未提供智力基准",
-      "tierBasis": null,
-      "tierBasisLabel": "",
-      "percentile": null,
-      "benchRef": {
-        "value": null,
-        "percentile": null,
-        "axis": "智力",
-        "sampleSize": 131,
-        "above": null,
-        "below": null,
-        "frontierGap": null,
-        "frontierPct": null,
-        "dist": {
-          "p50": 31,
-          "p75": 44,
-          "p90": 57,
-          "max": 65
-        }
-      },
-      "codingPercentile": null,
-      "agenticPercentile": null,
-      "score": 27.9,
-      "tags": [
-        "标称百万上下文",
-        "图片输入",
-        "音视频",
-        "工具调用",
-        "结构化输出",
-        "推理档位",
-        "可调推理档",
-        "无可用上游",
-        "官方免费层"
-      ],
-      "upstreamCount": 0,
-      "uptime1d": null,
-      "uptime30m": null,
-      "providers": [],
-      "quantizations": [],
-      "implicitCaching": false,
-      "modelCreatedAt": "2026-12-08"
     },
     {
       "id": "~recursive/flint-latest:free",
@@ -474,12 +399,13 @@
         "自带推理",
         "官方免费层"
       ],
-      "upstreamCount": 8,
-      "uptime1d": 99.86,
+      "upstreamCount": 9,
+      "uptime1d": 98.85,
       "uptime30m": 100,
       "providers": [
         "BaseTen",
         "CoreWeave",
+        "Crusoe",
         "Darkbloom",
         "DeepInfra",
         "Nebius",
@@ -488,6 +414,7 @@
         "Together"
       ],
       "quantizations": [
+        "bf16",
         "fp4",
         "nvfp4",
         "unknown"
@@ -627,8 +554,8 @@
         "可调推理档",
         "官方免费层"
       ],
-      "upstreamCount": 51,
-      "uptime1d": 99.79,
+      "upstreamCount": 50,
+      "uptime1d": 99.89,
       "uptime30m": 100,
       "providers": [
         "AkashML",
@@ -659,7 +586,6 @@
         "Reka",
         "Relace",
         "Sail Research",
-        "SambaNova",
         "SiliconFlow",
         "Tenstorrent",
         "Together",
@@ -736,7 +662,7 @@
         "官方免费层"
       ],
       "upstreamCount": 6,
-      "uptime1d": 99.07,
+      "uptime1d": 98.1,
       "uptime30m": 100,
       "providers": [
         "CoreWeave",
@@ -821,7 +747,7 @@
         "官方免费层"
       ],
       "upstreamCount": 7,
-      "uptime1d": 99.87,
+      "uptime1d": 99.96,
       "uptime30m": 100,
       "providers": [
         "BaseTen",
@@ -968,7 +894,7 @@
         "官方免费层"
       ],
       "upstreamCount": 14,
-      "uptime1d": 99.84,
+      "uptime1d": 99.9,
       "uptime30m": 100,
       "providers": [
         "AkashML",
@@ -1062,9 +988,9 @@
         "大参数",
         "官方免费层"
       ],
-      "upstreamCount": 21,
-      "uptime1d": 99,
-      "uptime30m": 100,
+      "upstreamCount": 22,
+      "uptime1d": 99.28,
+      "uptime30m": 98.89,
       "providers": [
         "AkashML",
         "Amazon Bedrock",
@@ -1082,6 +1008,7 @@
         "OpenInference",
         "Parasail",
         "PrimeIntellect",
+        "SambaNova",
         "SiliconFlow"
       ],
       "quantizations": [
