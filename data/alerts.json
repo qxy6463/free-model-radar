@@ -1,6 +1,24 @@
 {
-  "generatedAt": "2026-12-15T09:30:03.585Z",
+  "generatedAt": "2026-12-16T00:26:13.798Z",
   "items": [
+    {
+      "id": "20261216-082539|scaledown/toolcall-fast:free",
+      "at": "2026-12-16T08:25:39.3045301+08:00",
+      "type": "new",
+      "modelId": "scaledown/toolcall-fast:free",
+      "name": "ScaleDown: Toolcall Fast (free)",
+      "kindText": "官方免费层",
+      "score": 17.4,
+      "tier": "?",
+      "tierText": "OpenRouter 未提供智力基准",
+      "contextText": "100K",
+      "nominalText": "100K",
+      "tags": [
+        "工具调用",
+        "无可用上游",
+        "官方免费层"
+      ]
+    },
     {
       "id": "20261215-013745|~z-ai/glm-latest:free",
       "at": "2026-12-15T01:37:45.6411531+08:00",

@@ -1,6 +1,11 @@
 {
-  "generatedAt": "2026-12-15T09:30:03.585Z",
+  "generatedAt": "2026-12-16T00:26:13.798Z",
   "items": [
+    {
+      "at": "2026-12-16T08:25:58.9551834+08:00",
+      "type": "new",
+      "modelId": "scaledown/toolcall-fast:free"
+    },
     {
       "at": "2026-12-15T01:37:54.2822269+08:00",
       "type": "new",
