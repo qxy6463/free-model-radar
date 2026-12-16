@@ -1,11 +1,12 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-16T00:26:13.798Z",
-  "checkedAt": "2026-12-16T08:25:39.3045301+08:00",
-  "totalModels": 472,
+  "generatedAt": "2026-12-16T01:43:11.059Z",
+  "checkedAt": "2026-12-16T09:43:05.2800053+08:00",
+  "totalModels": 473,
   "freeCount": 15,
   "anchorsResolved": 5,
   "skippedNonText": [
+    "google/lyria-4",
     "google/lyria-3-pro-preview",
     "google/lyria-3-clip-preview"
   ],
