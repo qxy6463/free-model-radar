@@ -1,8 +1,8 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-17T00:32:00.794Z",
-  "checkedAt": "2026-12-17T08:31:46.9491933+08:00",
-  "totalModels": 473,
+  "generatedAt": "2026-12-17T07:43:21.710Z",
+  "checkedAt": "2026-12-17T15:43:05.1037112+08:00",
+  "totalModels": 472,
   "freeCount": 14,
   "anchorsResolved": 5,
   "skippedNonText": [
@@ -400,7 +400,7 @@
         "官方免费层"
       ],
       "upstreamCount": 9,
-      "uptime1d": 98.27,
+      "uptime1d": 99.35,
       "uptime30m": 100,
       "providers": [
         "BaseTen",
@@ -555,7 +555,7 @@
         "官方免费层"
       ],
       "upstreamCount": 54,
-      "uptime1d": 99.66,
+      "uptime1d": 99.71,
       "uptime30m": 100,
       "providers": [
         "AkashML",
@@ -664,8 +664,8 @@
         "官方免费层"
       ],
       "upstreamCount": 6,
-      "uptime1d": 98.34,
-      "uptime30m": 100,
+      "uptime1d": 99.32,
+      "uptime30m": 80,
       "providers": [
         "CoreWeave",
         "Darkbloom",
@@ -748,16 +748,18 @@
         "大参数",
         "官方免费层"
       ],
-      "upstreamCount": 7,
-      "uptime1d": 99.89,
+      "upstreamCount": 8,
+      "uptime1d": 99.91,
       "uptime30m": 100,
       "providers": [
         "BaseTen",
+        "CoreWeave",
         "DeepInfra",
         "Fireworks",
         "KT"
       ],
       "quantizations": [
+        "bf16",
         "fp4",
         "unknown"
       ],
@@ -896,7 +898,7 @@
         "官方免费层"
       ],
       "upstreamCount": 14,
-      "uptime1d": 99.96,
+      "uptime1d": 99.97,
       "uptime30m": 100,
       "providers": [
         "AkashML",
@@ -990,8 +992,8 @@
         "大参数",
         "官方免费层"
       ],
-      "upstreamCount": 21,
-      "uptime1d": 98.96,
+      "upstreamCount": 22,
+      "uptime1d": 99.15,
       "uptime30m": 100,
       "providers": [
         "AkashML",
@@ -1000,6 +1002,7 @@
         "CoreWeave",
         "Crusoe",
         "DeepInfra",
+        "Featherless",
         "Friendli",
         "Inferact vLLM",
         "KT",
@@ -1007,13 +1010,12 @@
         "Modal",
         "ModelRun",
         "NextBit",
-        "OpenInference",
         "Parasail",
         "PrimeIntellect",
+        "SambaNova",
         "SiliconFlow"
       ],
       "quantizations": [
-        "bf16",
         "fp4",
         "fp8",
         "nvfp4",
