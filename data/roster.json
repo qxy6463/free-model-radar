@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-18T09:43:14.074Z",
-  "checkedAt": "2026-12-18T17:43:04.4880579+08:00",
+  "generatedAt": "2026-12-18T15:43:19.929Z",
+  "checkedAt": "2026-12-18T23:43:04.4882960+08:00",
   "totalModels": 472,
   "freeCount": 14,
   "anchorsResolved": 5,
@@ -324,7 +324,7 @@
       ],
       "upstreamCount": 1,
       "uptime1d": 100,
-      "uptime30m": null,
+      "uptime30m": 100,
       "providers": [
         "Liquid"
       ],
@@ -400,7 +400,7 @@
         "官方免费层"
       ],
       "upstreamCount": 9,
-      "uptime1d": 99.78,
+      "uptime1d": 99.88,
       "uptime30m": 100,
       "providers": [
         "BaseTen",
@@ -554,8 +554,8 @@
         "可调推理档",
         "官方免费层"
       ],
-      "upstreamCount": 52,
-      "uptime1d": 99.91,
+      "upstreamCount": 53,
+      "uptime1d": 99.85,
       "uptime30m": 100,
       "providers": [
         "AkashML",
@@ -896,7 +896,7 @@
         "官方免费层"
       ],
       "upstreamCount": 13,
-      "uptime1d": 99.99,
+      "uptime1d": 99.81,
       "uptime30m": 100,
       "providers": [
         "AkashML",
@@ -989,9 +989,9 @@
         "大参数",
         "官方免费层"
       ],
-      "upstreamCount": 23,
-      "uptime1d": 99.46,
-      "uptime30m": 100,
+      "upstreamCount": 22,
+      "uptime1d": 99.12,
+      "uptime30m": 95.02,
       "providers": [
         "AkashML",
         "Amazon Bedrock",
@@ -1007,14 +1007,12 @@
         "Modal",
         "ModelRun",
         "NextBit",
-        "OpenInference",
         "Parasail",
         "PrimeIntellect",
         "SambaNova",
         "SiliconFlow"
       ],
       "quantizations": [
-        "bf16",
         "fp4",
         "fp8",
         "nvfp4",
