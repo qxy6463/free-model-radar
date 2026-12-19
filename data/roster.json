@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-19T09:43:14.979Z",
-  "checkedAt": "2026-12-19T17:43:05.2103779+08:00",
+  "generatedAt": "2026-12-19T11:43:19.942Z",
+  "checkedAt": "2026-12-19T19:43:05.3153159+08:00",
   "totalModels": 479,
   "freeCount": 15,
   "anchorsResolved": 5,
@@ -387,7 +387,7 @@
       ],
       "upstreamCount": 1,
       "uptime1d": 100,
-      "uptime30m": 100,
+      "uptime30m": null,
       "providers": [
         "Liquid"
       ],
@@ -463,7 +463,7 @@
         "官方免费层"
       ],
       "upstreamCount": 9,
-      "uptime1d": 99.92,
+      "uptime1d": 99.87,
       "uptime30m": 100,
       "providers": [
         "BaseTen",
@@ -610,7 +610,7 @@
         "官方免费层"
       ],
       "upstreamCount": 53,
-      "uptime1d": 99.83,
+      "uptime1d": 99.82,
       "uptime30m": 100,
       "providers": [
         "AkashML",
@@ -709,7 +709,7 @@
         "官方免费层"
       ],
       "upstreamCount": 5,
-      "uptime1d": 99.87,
+      "uptime1d": 99.95,
       "uptime30m": 100,
       "providers": [
         "CoreWeave",
@@ -785,7 +785,7 @@
         "官方免费层"
       ],
       "upstreamCount": 8,
-      "uptime1d": 99.85,
+      "uptime1d": 99.75,
       "uptime30m": 100,
       "providers": [
         "BaseTen",
@@ -925,8 +925,8 @@
         "自带推理",
         "官方免费层"
       ],
-      "upstreamCount": 15,
-      "uptime1d": 99.47,
+      "upstreamCount": 16,
+      "uptime1d": 99.53,
       "uptime30m": 100,
       "providers": [
         "AkashML",
@@ -937,6 +937,7 @@
         "Darkbloom",
         "DeepInfra",
         "Google",
+        "Inferact vLLM",
         "Inworld",
         "Io Net",
         "Makora",
@@ -950,6 +951,7 @@
         "fp4",
         "fp8",
         "int4",
+        "nvfp4",
         "unknown"
       ],
       "implicitCaching": true,
@@ -1013,9 +1015,9 @@
         "大参数",
         "官方免费层"
       ],
-      "upstreamCount": 21,
-      "uptime1d": 99.79,
-      "uptime30m": 100,
+      "upstreamCount": 22,
+      "uptime1d": 99.61,
+      "uptime30m": 99.27,
       "providers": [
         "AkashML",
         "Amazon Bedrock",
@@ -1034,6 +1036,7 @@
         "NextBit",
         "Parasail",
         "PrimeIntellect",
+        "SambaNova",
         "SiliconFlow"
       ],
       "quantizations": [
