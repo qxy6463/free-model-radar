@@ -1,8 +1,8 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-18T21:43:11.813Z",
-  "checkedAt": "2026-12-19T05:43:04.7283242+08:00",
-  "totalModels": 477,
+  "generatedAt": "2026-12-19T01:43:12.093Z",
+  "checkedAt": "2026-12-19T09:43:04.9871192+08:00",
+  "totalModels": 475,
   "freeCount": 14,
   "anchorsResolved": 5,
   "skippedNonText": [
@@ -51,16 +51,16 @@
         "value": null,
         "percentile": null,
         "axis": "智力",
-        "sampleSize": 136,
+        "sampleSize": 66,
         "above": null,
         "below": null,
         "frontierGap": null,
         "frontierPct": null,
         "dist": {
-          "p50": 31,
-          "p75": 44,
-          "p90": 57,
-          "max": 65
+          "p50": 35,
+          "p75": 50,
+          "p90": 55,
+          "max": 62
         }
       },
       "codingPercentile": null,
@@ -109,16 +109,16 @@
         "value": null,
         "percentile": null,
         "axis": "智力",
-        "sampleSize": 136,
+        "sampleSize": 66,
         "above": null,
         "below": null,
         "frontierGap": null,
         "frontierPct": null,
         "dist": {
-          "p50": 31,
-          "p75": 44,
-          "p90": 57,
-          "max": 65
+          "p50": 35,
+          "p75": 50,
+          "p90": 55,
+          "max": 62
         }
       },
       "codingPercentile": null,
@@ -170,16 +170,16 @@
         "value": null,
         "percentile": null,
         "axis": "智力",
-        "sampleSize": 136,
+        "sampleSize": 66,
         "above": null,
         "below": null,
         "frontierGap": null,
         "frontierPct": null,
         "dist": {
-          "p50": 31,
-          "p75": 44,
-          "p90": 57,
-          "max": 65
+          "p50": 35,
+          "p75": 50,
+          "p90": 55,
+          "max": 62
         }
       },
       "codingPercentile": null,
@@ -231,16 +231,16 @@
         "value": null,
         "percentile": null,
         "axis": "智力",
-        "sampleSize": 136,
+        "sampleSize": 66,
         "above": null,
         "below": null,
         "frontierGap": null,
         "frontierPct": null,
         "dist": {
-          "p50": 31,
-          "p75": 44,
-          "p90": 57,
-          "max": 65
+          "p50": 35,
+          "p75": 50,
+          "p90": 55,
+          "max": 62
         }
       },
       "codingPercentile": null,
@@ -278,41 +278,33 @@
       "supportsTools": true,
       "totalParamsB": 1.7,
       "activeParamsB": null,
-      "intelIndex": 6,
+      "intelIndex": null,
       "codingIndex": null,
       "agenticIndex": null,
-      "tier": "Q4",
-      "tierText": "后 50%",
-      "tierBasis": "intelligence_index",
-      "tierBasisLabel": "智力",
-      "percentile": 14.7,
+      "tier": "?",
+      "tierText": "OpenRouter 未提供智力基准",
+      "tierBasis": null,
+      "tierBasisLabel": "",
+      "percentile": null,
       "benchRef": {
-        "value": 6,
-        "percentile": 14.7,
+        "value": null,
+        "percentile": null,
         "axis": "智力",
-        "sampleSize": 136,
-        "above": {
-          "label": "Claude Sonnet 5.5",
-          "value": 55,
-          "delta": -49
-        },
+        "sampleSize": 66,
+        "above": null,
         "below": null,
-        "frontierGap": -53,
-        "frontierPct": 10,
+        "frontierGap": null,
+        "frontierPct": null,
         "dist": {
-          "p50": 31,
-          "p75": 44,
-          "p90": 57,
-          "max": 65
-        },
-        "frontier": {
-          "label": "Claude Opus 5.5",
-          "value": 59
+          "p50": 35,
+          "p75": 50,
+          "p90": 55,
+          "max": 62
         }
       },
       "codingPercentile": null,
       "agenticPercentile": null,
-      "score": 22.2,
+      "score": 18.4,
       "tags": [
         "标称长上下文",
         "实际长上下文",
@@ -354,41 +346,41 @@
       "supportsTools": true,
       "totalParamsB": null,
       "activeParamsB": null,
-      "intelIndex": 14,
+      "intelIndex": 13,
       "codingIndex": null,
       "agenticIndex": null,
       "tier": "Q4",
       "tierText": "后 50%",
       "tierBasis": "intelligence_index",
       "tierBasisLabel": "智力",
-      "percentile": 24.3,
+      "percentile": 7.6,
       "benchRef": {
-        "value": 14,
-        "percentile": 24.3,
+        "value": 13,
+        "percentile": 7.6,
         "axis": "智力",
-        "sampleSize": 136,
+        "sampleSize": 66,
         "above": {
           "label": "Claude Sonnet 5.5",
-          "value": 55,
-          "delta": -41
+          "value": 52,
+          "delta": -39
         },
         "below": null,
-        "frontierGap": -45,
+        "frontierGap": -42,
         "frontierPct": 24,
         "dist": {
-          "p50": 31,
-          "p75": 44,
-          "p90": 57,
-          "max": 65
+          "p50": 35,
+          "p75": 50,
+          "p90": 55,
+          "max": 62
         },
         "frontier": {
           "label": "Claude Opus 5.5",
-          "value": 59
+          "value": 55
         }
       },
       "codingPercentile": null,
       "agenticPercentile": null,
-      "score": 36.8,
+      "score": 36.2,
       "tags": [
         "标称百万上下文",
         "图片输入",
@@ -456,16 +448,16 @@
         "value": null,
         "percentile": null,
         "axis": "智力",
-        "sampleSize": 136,
+        "sampleSize": 66,
         "above": null,
         "below": null,
         "frontierGap": null,
         "frontierPct": null,
         "dist": {
-          "p50": 31,
-          "p75": 44,
-          "p90": 57,
-          "max": 65
+          "p50": 35,
+          "p75": 50,
+          "p90": 55,
+          "max": 62
         }
       },
       "codingPercentile": null,
@@ -510,41 +502,33 @@
       "supportsTools": true,
       "totalParamsB": null,
       "activeParamsB": null,
-      "intelIndex": 32,
+      "intelIndex": null,
       "codingIndex": null,
       "agenticIndex": null,
-      "tier": "Q3",
-      "tierText": "前 50%",
-      "tierBasis": "intelligence_index",
-      "tierBasisLabel": "智力",
-      "percentile": 58.1,
+      "tier": "?",
+      "tierText": "OpenRouter 未提供智力基准",
+      "tierBasis": null,
+      "tierBasisLabel": "",
+      "percentile": null,
       "benchRef": {
-        "value": 32,
-        "percentile": 58.1,
+        "value": null,
+        "percentile": null,
         "axis": "智力",
-        "sampleSize": 136,
-        "above": {
-          "label": "Claude Sonnet 5.5",
-          "value": 55,
-          "delta": -23
-        },
+        "sampleSize": 66,
+        "above": null,
         "below": null,
-        "frontierGap": -27,
-        "frontierPct": 54,
+        "frontierGap": null,
+        "frontierPct": null,
         "dist": {
-          "p50": 31,
-          "p75": 44,
-          "p90": 57,
-          "max": 65
-        },
-        "frontier": {
-          "label": "Claude Opus 5.5",
-          "value": 59
+          "p50": 35,
+          "p75": 50,
+          "p90": 55,
+          "max": 62
         }
       },
       "codingPercentile": null,
       "agenticPercentile": null,
-      "score": 40.3,
+      "score": 19.9,
       "tags": [
         "标称百万上下文",
         "实际长上下文",
@@ -619,41 +603,33 @@
       "supportsTools": true,
       "totalParamsB": null,
       "activeParamsB": null,
-      "intelIndex": 6,
+      "intelIndex": null,
       "codingIndex": null,
       "agenticIndex": null,
-      "tier": "Q4",
-      "tierText": "后 50%",
-      "tierBasis": "intelligence_index",
-      "tierBasisLabel": "智力",
-      "percentile": 14.7,
+      "tier": "?",
+      "tierText": "OpenRouter 未提供智力基准",
+      "tierBasis": null,
+      "tierBasisLabel": "",
+      "percentile": null,
       "benchRef": {
-        "value": 6,
-        "percentile": 14.7,
+        "value": null,
+        "percentile": null,
         "axis": "智力",
-        "sampleSize": 136,
-        "above": {
-          "label": "Claude Sonnet 5.5",
-          "value": 55,
-          "delta": -49
-        },
+        "sampleSize": 66,
+        "above": null,
         "below": null,
-        "frontierGap": -53,
-        "frontierPct": 10,
+        "frontierGap": null,
+        "frontierPct": null,
         "dist": {
-          "p50": 31,
-          "p75": 44,
-          "p90": 57,
-          "max": 65
-        },
-        "frontier": {
-          "label": "Claude Opus 5.5",
-          "value": 59
+          "p50": 35,
+          "p75": 50,
+          "p90": 55,
+          "max": 62
         }
       },
       "codingPercentile": null,
       "agenticPercentile": null,
-      "score": 22.2,
+      "score": 18.4,
       "tags": [
         "标称百万上下文",
         "实际仅262K",
@@ -701,41 +677,33 @@
       "supportsTools": true,
       "totalParamsB": 550,
       "activeParamsB": 55,
-      "intelIndex": 12,
+      "intelIndex": null,
       "codingIndex": null,
       "agenticIndex": null,
-      "tier": "Q4",
-      "tierText": "后 50%",
-      "tierBasis": "intelligence_index",
-      "tierBasisLabel": "智力",
-      "percentile": 19.9,
+      "tier": "?",
+      "tierText": "OpenRouter 未提供智力基准",
+      "tierBasis": null,
+      "tierBasisLabel": "",
+      "percentile": null,
       "benchRef": {
-        "value": 12,
-        "percentile": 19.9,
+        "value": null,
+        "percentile": null,
         "axis": "智力",
-        "sampleSize": 136,
-        "above": {
-          "label": "Claude Sonnet 5.5",
-          "value": 55,
-          "delta": -43
-        },
+        "sampleSize": 66,
+        "above": null,
         "below": null,
-        "frontierGap": -47,
-        "frontierPct": 20,
+        "frontierGap": null,
+        "frontierPct": null,
         "dist": {
-          "p50": 31,
-          "p75": 44,
-          "p90": 57,
-          "max": 65
-        },
-        "frontier": {
-          "label": "Claude Opus 5.5",
-          "value": 59
+          "p50": 35,
+          "p75": 50,
+          "p90": 55,
+          "max": 62
         }
       },
       "codingPercentile": null,
       "agenticPercentile": null,
-      "score": 26,
+      "score": 44.4,
       "tags": [
         "标称百万上下文",
         "实际仅262K",
@@ -796,16 +764,16 @@
         "value": null,
         "percentile": null,
         "axis": "智力",
-        "sampleSize": 136,
+        "sampleSize": 66,
         "above": null,
         "below": null,
         "frontierGap": null,
         "frontierPct": null,
         "dist": {
-          "p50": 31,
-          "p75": 44,
-          "p90": 57,
-          "max": 65
+          "p50": 35,
+          "p75": 50,
+          "p90": 55,
+          "max": 62
         }
       },
       "codingPercentile": null,
@@ -849,41 +817,33 @@
       "supportsTools": true,
       "totalParamsB": 26,
       "activeParamsB": 4,
-      "intelIndex": 4,
+      "intelIndex": null,
       "codingIndex": null,
       "agenticIndex": null,
-      "tier": "Q4",
-      "tierText": "后 50%",
-      "tierBasis": "intelligence_index",
-      "tierBasisLabel": "智力",
-      "percentile": 7.4,
+      "tier": "?",
+      "tierText": "OpenRouter 未提供智力基准",
+      "tierBasis": null,
+      "tierBasisLabel": "",
+      "percentile": null,
       "benchRef": {
-        "value": 4,
-        "percentile": 7.4,
+        "value": null,
+        "percentile": null,
         "axis": "智力",
-        "sampleSize": 136,
-        "above": {
-          "label": "Claude Sonnet 5.5",
-          "value": 55,
-          "delta": -51
-        },
+        "sampleSize": 66,
+        "above": null,
         "below": null,
-        "frontierGap": -55,
-        "frontierPct": 7,
+        "frontierGap": null,
+        "frontierPct": null,
         "dist": {
-          "p50": 31,
-          "p75": 44,
-          "p90": 57,
-          "max": 65
-        },
-        "frontier": {
-          "label": "Claude Opus 5.5",
-          "value": 59
+          "p50": 35,
+          "p75": 50,
+          "p90": 55,
+          "max": 62
         }
       },
       "codingPercentile": null,
       "agenticPercentile": null,
-      "score": 29,
+      "score": 26.4,
       "tags": [
         "标称长上下文",
         "图片输入",
@@ -942,41 +902,33 @@
       "supportsTools": true,
       "totalParamsB": 31,
       "activeParamsB": null,
-      "intelIndex": 4,
+      "intelIndex": null,
       "codingIndex": null,
       "agenticIndex": null,
-      "tier": "Q4",
-      "tierText": "后 50%",
-      "tierBasis": "intelligence_index",
-      "tierBasisLabel": "智力",
-      "percentile": 7.4,
+      "tier": "?",
+      "tierText": "OpenRouter 未提供智力基准",
+      "tierBasis": null,
+      "tierBasisLabel": "",
+      "percentile": null,
       "benchRef": {
-        "value": 4,
-        "percentile": 7.4,
+        "value": null,
+        "percentile": null,
         "axis": "智力",
-        "sampleSize": 136,
-        "above": {
-          "label": "Claude Sonnet 5.5",
-          "value": 55,
-          "delta": -51
-        },
+        "sampleSize": 66,
+        "above": null,
         "below": null,
-        "frontierGap": -55,
-        "frontierPct": 7,
+        "frontierGap": null,
+        "frontierPct": null,
         "dist": {
-          "p50": 31,
-          "p75": 44,
-          "p90": 57,
-          "max": 65
-        },
-        "frontier": {
-          "label": "Claude Opus 5.5",
-          "value": 59
+          "p50": 35,
+          "p75": 50,
+          "p90": 55,
+          "max": 62
         }
       },
       "codingPercentile": null,
       "agenticPercentile": null,
-      "score": 29,
+      "score": 41.4,
       "tags": [
         "标称长上下文",
         "图片输入",
@@ -1054,16 +1006,16 @@
         "value": null,
         "percentile": null,
         "axis": "智力",
-        "sampleSize": 136,
+        "sampleSize": 66,
         "above": null,
         "below": null,
         "frontierGap": null,
         "frontierPct": null,
         "dist": {
-          "p50": 31,
-          "p75": 44,
-          "p90": 57,
-          "max": 65
+          "p50": 35,
+          "p75": 50,
+          "p90": 55,
+          "max": 62
         }
       },
       "codingPercentile": null,
