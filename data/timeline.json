@@ -1,6 +1,11 @@
 {
-  "generatedAt": "2026-12-19T03:43:19.762Z",
+  "generatedAt": "2026-12-19T05:43:27.215Z",
   "items": [
+    {
+      "at": "2026-12-19T13:43:12.7827301+08:00",
+      "type": "new",
+      "modelId": "prime-intellect/intellect-4:free"
+    },
     {
       "at": "2026-12-16T17:43:15.1191526+08:00",
       "type": "removed",
