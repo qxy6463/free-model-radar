@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-19T01:43:12.093Z",
-  "checkedAt": "2026-12-19T09:43:04.9871192+08:00",
+  "generatedAt": "2026-12-19T03:43:19.762Z",
+  "checkedAt": "2026-12-19T11:43:06.0833321+08:00",
   "totalModels": 475,
   "freeCount": 14,
   "anchorsResolved": 5,
@@ -392,7 +392,7 @@
         "官方免费层"
       ],
       "upstreamCount": 9,
-      "uptime1d": 99.88,
+      "uptime1d": 99.92,
       "uptime30m": 100,
       "providers": [
         "BaseTen",
@@ -539,7 +539,7 @@
         "官方免费层"
       ],
       "upstreamCount": 53,
-      "uptime1d": 99.82,
+      "uptime1d": 99.83,
       "uptime30m": 100,
       "providers": [
         "AkashML",
@@ -638,7 +638,7 @@
         "官方免费层"
       ],
       "upstreamCount": 5,
-      "uptime1d": 99.84,
+      "uptime1d": 99.87,
       "uptime30m": 100,
       "providers": [
         "CoreWeave",
@@ -713,8 +713,8 @@
         "大参数",
         "官方免费层"
       ],
-      "upstreamCount": 7,
-      "uptime1d": 99.95,
+      "upstreamCount": 8,
+      "uptime1d": 99.85,
       "uptime30m": 100,
       "providers": [
         "BaseTen",
@@ -854,8 +854,8 @@
         "自带推理",
         "官方免费层"
       ],
-      "upstreamCount": 13,
-      "uptime1d": 99.8,
+      "upstreamCount": 15,
+      "uptime1d": 99.47,
       "uptime30m": 100,
       "providers": [
         "AkashML",
@@ -865,6 +865,8 @@
         "CoreWeave",
         "Darkbloom",
         "DeepInfra",
+        "Google",
+        "Inworld",
         "Io Net",
         "Makora",
         "NextBit",
@@ -940,8 +942,8 @@
         "大参数",
         "官方免费层"
       ],
-      "upstreamCount": 24,
-      "uptime1d": 99.21,
+      "upstreamCount": 21,
+      "uptime1d": 99.79,
       "uptime30m": 100,
       "providers": [
         "AkashML",
@@ -959,14 +961,11 @@
         "Modal",
         "ModelRun",
         "NextBit",
-        "OpenInference",
         "Parasail",
         "PrimeIntellect",
-        "SambaNova",
         "SiliconFlow"
       ],
       "quantizations": [
-        "bf16",
         "fp4",
         "fp8",
         "nvfp4",
