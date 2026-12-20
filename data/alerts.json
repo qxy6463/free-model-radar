@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T19:43:12.263Z",
+  "generatedAt": "2026-12-20T02:06:28.166Z",
   "items": [
     {
       "id": "20261219-134305|prime-intellect/intellect-4:free",
@@ -360,34 +360,6 @@
       "type": "removed",
       "modelId": "dots-studio/dots-3-note-preview:free",
       "name": "dots-studio/dots-3-note-preview:free",
-      "kindText": "",
-      "score": 0,
-      "tier": "",
-      "tierText": "",
-      "contextText": "",
-      "nominalText": "",
-      "tags": []
-    },
-    {
-      "id": "20261120-094304|thinkingmachines/inkling-2-small:free",
-      "at": "2026-11-20T09:43:04.4039505+08:00",
-      "type": "removed",
-      "modelId": "thinkingmachines/inkling-2-small:free",
-      "name": "thinkingmachines/inkling-2-small:free",
-      "kindText": "",
-      "score": 0,
-      "tier": "",
-      "tierText": "",
-      "contextText": "",
-      "nominalText": "",
-      "tags": []
-    },
-    {
-      "id": "20261120-094304|cohere/north-mini-code:free",
-      "at": "2026-11-20T09:43:04.4039505+08:00",
-      "type": "removed",
-      "modelId": "cohere/north-mini-code:free",
-      "name": "cohere/north-mini-code:free",
       "kindText": "",
       "score": 0,
       "tier": "",
