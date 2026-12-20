@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-20T09:30:03.366Z",
-  "checkedAt": "2026-12-20T15:43:05.6554402+08:00",
+  "generatedAt": "2026-12-20T09:43:17.130Z",
+  "checkedAt": "2026-12-20T17:43:05.4129524+08:00",
   "totalModels": 479,
   "freeCount": 15,
   "anchorsResolved": 5,
@@ -463,7 +463,7 @@
         "官方免费层"
       ],
       "upstreamCount": 9,
-      "uptime1d": 99.91,
+      "uptime1d": 99.89,
       "uptime30m": 100,
       "providers": [
         "BaseTen",
@@ -609,8 +609,8 @@
         "可调推理档",
         "官方免费层"
       ],
-      "upstreamCount": 53,
-      "uptime1d": 99.95,
+      "upstreamCount": 51,
+      "uptime1d": 99.97,
       "uptime30m": 100,
       "providers": [
         "AkashML",
@@ -640,7 +640,6 @@
         "Reka",
         "Relace",
         "Sail Research",
-        "SambaNova",
         "SiliconFlow",
         "Tenstorrent",
         "Together",
@@ -709,8 +708,8 @@
         "官方免费层"
       ],
       "upstreamCount": 5,
-      "uptime1d": 99.74,
-      "uptime30m": 95.37,
+      "uptime1d": 99.68,
+      "uptime30m": 100,
       "providers": [
         "CoreWeave",
         "Darkbloom",
@@ -785,7 +784,7 @@
         "官方免费层"
       ],
       "upstreamCount": 8,
-      "uptime1d": 99.76,
+      "uptime1d": 99.75,
       "uptime30m": 100,
       "providers": [
         "BaseTen",
@@ -926,7 +925,7 @@
         "官方免费层"
       ],
       "upstreamCount": 16,
-      "uptime1d": 99.96,
+      "uptime1d": 99.98,
       "uptime30m": 100,
       "providers": [
         "AkashML",
@@ -1016,7 +1015,7 @@
         "官方免费层"
       ],
       "upstreamCount": 22,
-      "uptime1d": 99.58,
+      "uptime1d": 99.28,
       "uptime30m": 100,
       "providers": [
         "AkashML",
@@ -1034,12 +1033,13 @@
         "Modal",
         "ModelRun",
         "NextBit",
+        "OpenInference",
         "Parasail",
         "PrimeIntellect",
-        "SambaNova",
-        "SiliconFlow"
+        "SambaNova"
       ],
       "quantizations": [
+        "bf16",
         "fp4",
         "fp8",
         "nvfp4",
