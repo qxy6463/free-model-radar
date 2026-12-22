@@ -1,8 +1,8 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-21T13:43:19.918Z",
-  "checkedAt": "2026-12-21T21:43:04.2686560+08:00",
-  "totalModels": 482,
+  "generatedAt": "2026-12-22T03:43:22.532Z",
+  "checkedAt": "2026-12-22T11:43:04.5650266+08:00",
+  "totalModels": 488,
   "freeCount": 15,
   "anchorsResolved": 5,
   "skippedNonText": [
@@ -55,7 +55,7 @@
         "value": null,
         "percentile": null,
         "axis": "智力",
-        "sampleSize": 68,
+        "sampleSize": 73,
         "above": null,
         "below": null,
         "frontierGap": null,
@@ -63,8 +63,8 @@
         "dist": {
           "p50": 35,
           "p75": 50,
-          "p90": 55,
-          "max": 62
+          "p90": 59,
+          "max": 65
         }
       },
       "codingPercentile": null,
@@ -122,7 +122,7 @@
         "value": null,
         "percentile": null,
         "axis": "智力",
-        "sampleSize": 68,
+        "sampleSize": 73,
         "above": null,
         "below": null,
         "frontierGap": null,
@@ -130,8 +130,8 @@
         "dist": {
           "p50": 35,
           "p75": 50,
-          "p90": 55,
-          "max": 62
+          "p90": 59,
+          "max": 65
         }
       },
       "codingPercentile": null,
@@ -180,7 +180,7 @@
         "value": null,
         "percentile": null,
         "axis": "智力",
-        "sampleSize": 68,
+        "sampleSize": 73,
         "above": null,
         "below": null,
         "frontierGap": null,
@@ -188,8 +188,8 @@
         "dist": {
           "p50": 35,
           "p75": 50,
-          "p90": 55,
-          "max": 62
+          "p90": 59,
+          "max": 65
         }
       },
       "codingPercentile": null,
@@ -241,7 +241,7 @@
         "value": null,
         "percentile": null,
         "axis": "智力",
-        "sampleSize": 68,
+        "sampleSize": 73,
         "above": null,
         "below": null,
         "frontierGap": null,
@@ -249,8 +249,8 @@
         "dist": {
           "p50": 35,
           "p75": 50,
-          "p90": 55,
-          "max": 62
+          "p90": 59,
+          "max": 65
         }
       },
       "codingPercentile": null,
@@ -302,7 +302,7 @@
         "value": null,
         "percentile": null,
         "axis": "智力",
-        "sampleSize": 68,
+        "sampleSize": 73,
         "above": null,
         "below": null,
         "frontierGap": null,
@@ -310,8 +310,8 @@
         "dist": {
           "p50": 35,
           "p75": 50,
-          "p90": 55,
-          "max": 62
+          "p90": 59,
+          "max": 65
         }
       },
       "codingPercentile": null,
@@ -361,7 +361,7 @@
         "value": null,
         "percentile": null,
         "axis": "智力",
-        "sampleSize": 68,
+        "sampleSize": 73,
         "above": null,
         "below": null,
         "frontierGap": null,
@@ -369,8 +369,8 @@
         "dist": {
           "p50": 35,
           "p75": 50,
-          "p90": 55,
-          "max": 62
+          "p90": 59,
+          "max": 65
         }
       },
       "codingPercentile": null,
@@ -424,12 +424,12 @@
       "tierText": "后 50%",
       "tierBasis": "intelligence_index",
       "tierBasisLabel": "智力",
-      "percentile": 7.4,
+      "percentile": 6.8,
       "benchRef": {
         "value": 13,
-        "percentile": 7.4,
+        "percentile": 6.8,
         "axis": "智力",
-        "sampleSize": 68,
+        "sampleSize": 73,
         "above": {
           "label": "Claude Sonnet 5.5",
           "value": 52,
@@ -441,8 +441,8 @@
         "dist": {
           "p50": 35,
           "p75": 50,
-          "p90": 55,
-          "max": 62
+          "p90": 59,
+          "max": 65
         },
         "frontier": {
           "label": "Claude Opus 5.5",
@@ -463,7 +463,7 @@
         "官方免费层"
       ],
       "upstreamCount": 9,
-      "uptime1d": 99.7,
+      "uptime1d": 99.98,
       "uptime30m": 100,
       "providers": [
         "BaseTen",
@@ -519,7 +519,7 @@
         "value": null,
         "percentile": null,
         "axis": "智力",
-        "sampleSize": 68,
+        "sampleSize": 73,
         "above": null,
         "below": null,
         "frontierGap": null,
@@ -527,8 +527,8 @@
         "dist": {
           "p50": 35,
           "p75": 50,
-          "p90": 55,
-          "max": 62
+          "p90": 59,
+          "max": 65
         }
       },
       "codingPercentile": null,
@@ -585,7 +585,7 @@
         "value": null,
         "percentile": null,
         "axis": "智力",
-        "sampleSize": 68,
+        "sampleSize": 73,
         "above": null,
         "below": null,
         "frontierGap": null,
@@ -593,8 +593,8 @@
         "dist": {
           "p50": 35,
           "p75": 50,
-          "p90": 55,
-          "max": 62
+          "p90": 59,
+          "max": 65
         }
       },
       "codingPercentile": null,
@@ -609,8 +609,8 @@
         "可调推理档",
         "官方免费层"
       ],
-      "upstreamCount": 51,
-      "uptime1d": 99.88,
+      "upstreamCount": 52,
+      "uptime1d": 99.85,
       "uptime30m": 100,
       "providers": [
         "AkashML",
@@ -629,10 +629,11 @@
         "Friendli",
         "Inceptron",
         "InferenceNet",
-        "Makora",
         "Mistral",
         "Modal",
         "ModelRun",
+        "Morph",
+        "Nebius",
         "Nex AGI",
         "Parasail",
         "Pearl Research",
@@ -685,7 +686,7 @@
         "value": null,
         "percentile": null,
         "axis": "智力",
-        "sampleSize": 68,
+        "sampleSize": 73,
         "above": null,
         "below": null,
         "frontierGap": null,
@@ -693,8 +694,8 @@
         "dist": {
           "p50": 35,
           "p75": 50,
-          "p90": 55,
-          "max": 62
+          "p90": 59,
+          "max": 65
         }
       },
       "codingPercentile": null,
@@ -708,7 +709,7 @@
         "官方免费层"
       ],
       "upstreamCount": 5,
-      "uptime1d": 99.91,
+      "uptime1d": 99.94,
       "uptime30m": 100,
       "providers": [
         "CoreWeave",
@@ -759,7 +760,7 @@
         "value": null,
         "percentile": null,
         "axis": "智力",
-        "sampleSize": 68,
+        "sampleSize": 73,
         "above": null,
         "below": null,
         "frontierGap": null,
@@ -767,8 +768,8 @@
         "dist": {
           "p50": 35,
           "p75": 50,
-          "p90": 55,
-          "max": 62
+          "p90": 59,
+          "max": 65
         }
       },
       "codingPercentile": null,
@@ -783,19 +784,18 @@
         "大参数",
         "官方免费层"
       ],
-      "upstreamCount": 8,
-      "uptime1d": 99.87,
+      "upstreamCount": 7,
+      "uptime1d": 99.75,
       "uptime30m": 100,
       "providers": [
         "BaseTen",
-        "CoreWeave",
         "DeepInfra",
         "Fireworks",
         "KT"
       ],
       "quantizations": [
-        "bf16",
         "fp4",
+        "nvfp4",
         "unknown"
       ],
       "implicitCaching": true,
@@ -834,7 +834,7 @@
         "value": null,
         "percentile": null,
         "axis": "智力",
-        "sampleSize": 68,
+        "sampleSize": 73,
         "above": null,
         "below": null,
         "frontierGap": null,
@@ -842,8 +842,8 @@
         "dist": {
           "p50": 35,
           "p75": 50,
-          "p90": 55,
-          "max": 62
+          "p90": 59,
+          "max": 65
         }
       },
       "codingPercentile": null,
@@ -899,7 +899,7 @@
         "value": null,
         "percentile": null,
         "axis": "智力",
-        "sampleSize": 68,
+        "sampleSize": 73,
         "above": null,
         "below": null,
         "frontierGap": null,
@@ -907,8 +907,8 @@
         "dist": {
           "p50": 35,
           "p75": 50,
-          "p90": 55,
-          "max": 62
+          "p90": 59,
+          "max": 65
         }
       },
       "codingPercentile": null,
@@ -924,8 +924,8 @@
         "自带推理",
         "官方免费层"
       ],
-      "upstreamCount": 16,
-      "uptime1d": 99.98,
+      "upstreamCount": 14,
+      "uptime1d": 99.97,
       "uptime30m": 100,
       "providers": [
         "AkashML",
@@ -935,15 +935,13 @@
         "CoreWeave",
         "Darkbloom",
         "DeepInfra",
-        "Google",
         "Inferact vLLM",
         "Inworld",
         "Io Net",
         "Makora",
         "NextBit",
         "Parasail",
-        "PrimeIntellect",
-        "SiliconFlow"
+        "PrimeIntellect"
       ],
       "quantizations": [
         "bf16",
@@ -988,7 +986,7 @@
         "value": null,
         "percentile": null,
         "axis": "智力",
-        "sampleSize": 68,
+        "sampleSize": 73,
         "above": null,
         "below": null,
         "frontierGap": null,
@@ -996,8 +994,8 @@
         "dist": {
           "p50": 35,
           "p75": 50,
-          "p90": 55,
-          "max": 62
+          "p90": 59,
+          "max": 65
         }
       },
       "codingPercentile": null,
@@ -1014,9 +1012,9 @@
         "大参数",
         "官方免费层"
       ],
-      "upstreamCount": 23,
-      "uptime1d": 98.99,
-      "uptime30m": 100,
+      "upstreamCount": 22,
+      "uptime1d": 99.15,
+      "uptime30m": 99.83,
       "providers": [
         "AkashML",
         "Amazon Bedrock",
@@ -1029,7 +1027,6 @@
         "Inferact vLLM",
         "Inworld",
         "KT",
-        "Makora",
         "Modal",
         "ModelRun",
         "NextBit",
@@ -1043,6 +1040,7 @@
         "bf16",
         "fp4",
         "fp8",
+        "mxfp4",
         "nvfp4",
         "unknown"
       ],
@@ -1080,7 +1078,7 @@
         "value": null,
         "percentile": null,
         "axis": "智力",
-        "sampleSize": 68,
+        "sampleSize": 73,
         "above": null,
         "below": null,
         "frontierGap": null,
@@ -1088,8 +1086,8 @@
         "dist": {
           "p50": 35,
           "p75": 50,
-          "p90": 55,
-          "max": 62
+          "p90": 59,
+          "max": 65
         }
       },
       "codingPercentile": null,
