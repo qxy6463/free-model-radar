@@ -1,6 +1,30 @@
 {
-  "generatedAt": "2026-12-22T09:43:15.228Z",
+  "generatedAt": "2026-12-22T13:43:25.659Z",
   "items": [
+    {
+      "id": "20261222-214304|particle-ai/particle-1:free",
+      "at": "2026-12-22T21:43:04.4794173+08:00",
+      "type": "new",
+      "modelId": "particle-ai/particle-1:free",
+      "name": "Particle AI: Particle-1 (free)",
+      "kindText": "官方免费层",
+      "score": 24.9,
+      "tier": "?",
+      "tierText": "OpenRouter 未提供智力基准",
+      "contextText": "1.05M",
+      "nominalText": "1.05M",
+      "tags": [
+        "标称百万上下文",
+        "图片输入",
+        "实际长上下文",
+        "工具调用",
+        "结构化输出",
+        "推理档位",
+        "可调推理档",
+        "单上游",
+        "官方免费层"
+      ]
+    },
     {
       "id": "20261219-134305|prime-intellect/intellect-4:free",
       "at": "2026-12-19T13:43:05.2911899+08:00",
