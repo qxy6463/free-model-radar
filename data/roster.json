@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-23T09:30:02.739Z",
-  "checkedAt": "2026-12-23T15:43:04.1508864+08:00",
+  "generatedAt": "2026-12-23T11:43:26.315Z",
+  "checkedAt": "2026-12-23T19:43:04.1912315+08:00",
   "totalModels": 488,
   "freeCount": 15,
   "anchorsResolved": 5,
@@ -482,7 +482,7 @@
         "官方免费层"
       ],
       "upstreamCount": 9,
-      "uptime1d": 99.14,
+      "uptime1d": 99.8,
       "uptime30m": 100,
       "providers": [
         "BaseTen",
@@ -628,8 +628,8 @@
         "可调推理档",
         "官方免费层"
       ],
-      "upstreamCount": 52,
-      "uptime1d": 97.89,
+      "upstreamCount": 53,
+      "uptime1d": 97.93,
       "uptime30m": 100,
       "providers": [
         "AkashML",
@@ -661,6 +661,7 @@
         "Sail Research",
         "SambaNova",
         "SiliconFlow",
+        "Tenstorrent",
         "Together",
         "Wafer",
         "Z.AI"
@@ -727,7 +728,7 @@
         "官方免费层"
       ],
       "upstreamCount": 5,
-      "uptime1d": 99.63,
+      "uptime1d": 99.44,
       "uptime30m": 100,
       "providers": [
         "CoreWeave",
@@ -803,7 +804,7 @@
         "官方免费层"
       ],
       "upstreamCount": 7,
-      "uptime1d": 97.86,
+      "uptime1d": 97.18,
       "uptime30m": 100,
       "providers": [
         "BaseTen",
@@ -943,7 +944,7 @@
         "官方免费层"
       ],
       "upstreamCount": 18,
-      "uptime1d": 99.94,
+      "uptime1d": 99.96,
       "uptime30m": 100,
       "providers": [
         "AkashML",
@@ -1033,9 +1034,9 @@
         "大参数",
         "官方免费层"
       ],
-      "upstreamCount": 23,
-      "uptime1d": 99.66,
-      "uptime30m": 100,
+      "upstreamCount": 22,
+      "uptime1d": 99.06,
+      "uptime30m": 99.85,
       "providers": [
         "AkashML",
         "Amazon Bedrock",
@@ -1046,7 +1047,6 @@
         "Featherless",
         "Friendli",
         "Inferact vLLM",
-        "InferenceNet",
         "Inworld",
         "KT",
         "Modal",
@@ -1055,6 +1055,7 @@
         "OpenInference",
         "Parasail",
         "PrimeIntellect",
+        "SambaNova",
         "SiliconFlow"
       ],
       "quantizations": [
