@@ -1,9 +1,9 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-22T13:43:25.659Z",
-  "checkedAt": "2026-12-22T21:43:04.4794173+08:00",
-  "totalModels": 489,
-  "freeCount": 16,
+  "generatedAt": "2026-12-23T03:43:11.927Z",
+  "checkedAt": "2026-12-23T11:43:04.4063232+08:00",
+  "totalModels": 488,
+  "freeCount": 15,
   "anchorsResolved": 5,
   "skippedNonText": [
     "google/lyria-4",
@@ -55,14 +55,14 @@
         "value": null,
         "percentile": null,
         "axis": "智力",
-        "sampleSize": 73,
+        "sampleSize": 75,
         "above": null,
         "below": null,
         "frontierGap": null,
         "frontierPct": null,
         "dist": {
-          "p50": 35,
-          "p75": 50,
+          "p50": 36,
+          "p75": 52,
           "p90": 59,
           "max": 65
         }
@@ -91,64 +91,6 @@
       ],
       "implicitCaching": true,
       "modelCreatedAt": "2026-12-19"
-    },
-    {
-      "id": "scaledown/toolcall-fast:free",
-      "name": "ScaleDown: Toolcall Fast (free)",
-      "kind": "free-tier",
-      "kindText": "官方免费层",
-      "contextText": "100K",
-      "nominalText": "100K",
-      "effectiveContext": 100000,
-      "nominalContext": 100000,
-      "contextShrunk": false,
-      "maxOutputTokens": 90000,
-      "inputModalities": [
-        "text"
-      ],
-      "reasoningEfforts": [],
-      "supportsTools": true,
-      "totalParamsB": null,
-      "activeParamsB": null,
-      "intelIndex": null,
-      "codingIndex": null,
-      "agenticIndex": null,
-      "tier": "?",
-      "tierText": "OpenRouter 未提供智力基准",
-      "tierBasis": null,
-      "tierBasisLabel": "",
-      "percentile": null,
-      "benchRef": {
-        "value": null,
-        "percentile": null,
-        "axis": "智力",
-        "sampleSize": 73,
-        "above": null,
-        "below": null,
-        "frontierGap": null,
-        "frontierPct": null,
-        "dist": {
-          "p50": 35,
-          "p75": 50,
-          "p90": 59,
-          "max": 65
-        }
-      },
-      "codingPercentile": null,
-      "agenticPercentile": null,
-      "score": 17.4,
-      "tags": [
-        "工具调用",
-        "无可用上游",
-        "官方免费层"
-      ],
-      "upstreamCount": 0,
-      "uptime1d": null,
-      "uptime30m": null,
-      "providers": [],
-      "quantizations": [],
-      "implicitCaching": false,
-      "modelCreatedAt": "2026-12-16"
     },
     {
       "id": "~recursive/flint-latest:free",
@@ -180,14 +122,14 @@
         "value": null,
         "percentile": null,
         "axis": "智力",
-        "sampleSize": 73,
+        "sampleSize": 75,
         "above": null,
         "below": null,
         "frontierGap": null,
         "frontierPct": null,
         "dist": {
-          "p50": 35,
-          "p75": 50,
+          "p50": 36,
+          "p75": 52,
           "p90": 59,
           "max": 65
         }
@@ -241,14 +183,14 @@
         "value": null,
         "percentile": null,
         "axis": "智力",
-        "sampleSize": 73,
+        "sampleSize": 75,
         "above": null,
         "below": null,
         "frontierGap": null,
         "frontierPct": null,
         "dist": {
-          "p50": 35,
-          "p75": 50,
+          "p50": 36,
+          "p75": 52,
           "p90": 59,
           "max": 65
         }
@@ -302,14 +244,14 @@
         "value": null,
         "percentile": null,
         "axis": "智力",
-        "sampleSize": 73,
+        "sampleSize": 75,
         "above": null,
         "below": null,
         "frontierGap": null,
         "frontierPct": null,
         "dist": {
-          "p50": 35,
-          "p75": 50,
+          "p50": 36,
+          "p75": 52,
           "p90": 59,
           "max": 65
         }
@@ -361,14 +303,14 @@
         "value": null,
         "percentile": null,
         "axis": "智力",
-        "sampleSize": 73,
+        "sampleSize": 75,
         "above": null,
         "below": null,
         "frontierGap": null,
         "frontierPct": null,
         "dist": {
-          "p50": 35,
-          "p75": 50,
+          "p50": 36,
+          "p75": 52,
           "p90": 59,
           "max": 65
         }
@@ -436,14 +378,14 @@
         "value": null,
         "percentile": null,
         "axis": "智力",
-        "sampleSize": 73,
+        "sampleSize": 75,
         "above": null,
         "below": null,
         "frontierGap": null,
         "frontierPct": null,
         "dist": {
-          "p50": 35,
-          "p75": 50,
+          "p50": 36,
+          "p75": 52,
           "p90": 59,
           "max": 65
         }
@@ -501,12 +443,12 @@
       "tierText": "后 50%",
       "tierBasis": "intelligence_index",
       "tierBasisLabel": "智力",
-      "percentile": 6.8,
+      "percentile": 6.7,
       "benchRef": {
         "value": 13,
-        "percentile": 6.8,
+        "percentile": 6.7,
         "axis": "智力",
-        "sampleSize": 73,
+        "sampleSize": 75,
         "above": {
           "label": "Claude Sonnet 5.5",
           "value": 52,
@@ -516,8 +458,8 @@
         "frontierGap": -42,
         "frontierPct": 24,
         "dist": {
-          "p50": 35,
-          "p75": 50,
+          "p50": 36,
+          "p75": 52,
           "p90": 59,
           "max": 65
         },
@@ -539,17 +481,24 @@
         "自带推理",
         "官方免费层"
       ],
-      "upstreamCount": 4,
-      "uptime1d": 100,
+      "upstreamCount": 9,
+      "uptime1d": 99.14,
       "uptime30m": 100,
       "providers": [
         "BaseTen",
+        "CoreWeave",
+        "Crusoe",
+        "Darkbloom",
+        "DeepInfra",
         "Nebius",
+        "PrimaLabs",
         "River",
         "Together"
       ],
       "quantizations": [
+        "bf16",
         "fp4",
+        "nvfp4",
         "unknown"
       ],
       "implicitCaching": true,
@@ -589,14 +538,14 @@
         "value": null,
         "percentile": null,
         "axis": "智力",
-        "sampleSize": 73,
+        "sampleSize": 75,
         "above": null,
         "below": null,
         "frontierGap": null,
         "frontierPct": null,
         "dist": {
-          "p50": 35,
-          "p75": 50,
+          "p50": 36,
+          "p75": 52,
           "p90": 59,
           "max": 65
         }
@@ -655,14 +604,14 @@
         "value": null,
         "percentile": null,
         "axis": "智力",
-        "sampleSize": 73,
+        "sampleSize": 75,
         "above": null,
         "below": null,
         "frontierGap": null,
         "frontierPct": null,
         "dist": {
-          "p50": 35,
-          "p75": 50,
+          "p50": 36,
+          "p75": 52,
           "p90": 59,
           "max": 65
         }
@@ -680,7 +629,7 @@
         "官方免费层"
       ],
       "upstreamCount": 52,
-      "uptime1d": 99.86,
+      "uptime1d": 97.89,
       "uptime30m": 100,
       "providers": [
         "AkashML",
@@ -712,7 +661,6 @@
         "Sail Research",
         "SambaNova",
         "SiliconFlow",
-        "Tenstorrent",
         "Together",
         "Wafer",
         "Z.AI"
@@ -756,14 +704,14 @@
         "value": null,
         "percentile": null,
         "axis": "智力",
-        "sampleSize": 73,
+        "sampleSize": 75,
         "above": null,
         "below": null,
         "frontierGap": null,
         "frontierPct": null,
         "dist": {
-          "p50": 35,
-          "p75": 50,
+          "p50": 36,
+          "p75": 52,
           "p90": 59,
           "max": 65
         }
@@ -779,8 +727,8 @@
         "官方免费层"
       ],
       "upstreamCount": 5,
-      "uptime1d": 99.9,
-      "uptime30m": 98,
+      "uptime1d": 99.63,
+      "uptime30m": 100,
       "providers": [
         "CoreWeave",
         "Darkbloom",
@@ -830,14 +778,14 @@
         "value": null,
         "percentile": null,
         "axis": "智力",
-        "sampleSize": 73,
+        "sampleSize": 75,
         "above": null,
         "below": null,
         "frontierGap": null,
         "frontierPct": null,
         "dist": {
-          "p50": 35,
-          "p75": 50,
+          "p50": 36,
+          "p75": 52,
           "p90": 59,
           "max": 65
         }
@@ -854,9 +802,9 @@
         "大参数",
         "官方免费层"
       ],
-      "upstreamCount": 6,
-      "uptime1d": 99.49,
-      "uptime30m": 96.47,
+      "upstreamCount": 7,
+      "uptime1d": 97.86,
+      "uptime30m": 100,
       "providers": [
         "BaseTen",
         "DeepInfra",
@@ -904,14 +852,14 @@
         "value": null,
         "percentile": null,
         "axis": "智力",
-        "sampleSize": 73,
+        "sampleSize": 75,
         "above": null,
         "below": null,
         "frontierGap": null,
         "frontierPct": null,
         "dist": {
-          "p50": 35,
-          "p75": 50,
+          "p50": 36,
+          "p75": 52,
           "p90": 59,
           "max": 65
         }
@@ -969,14 +917,14 @@
         "value": null,
         "percentile": null,
         "axis": "智力",
-        "sampleSize": 73,
+        "sampleSize": 75,
         "above": null,
         "below": null,
         "frontierGap": null,
         "frontierPct": null,
         "dist": {
-          "p50": 35,
-          "p75": 50,
+          "p50": 36,
+          "p75": 52,
           "p90": 59,
           "max": 65
         }
@@ -994,8 +942,8 @@
         "自带推理",
         "官方免费层"
       ],
-      "upstreamCount": 16,
-      "uptime1d": 99.87,
+      "upstreamCount": 18,
+      "uptime1d": 99.94,
       "uptime30m": 100,
       "providers": [
         "AkashML",
@@ -1007,6 +955,7 @@
         "DeepInfra",
         "Google",
         "Inferact vLLM",
+        "InferenceNet",
         "Inworld",
         "Io Net",
         "Makora",
@@ -1058,14 +1007,14 @@
         "value": null,
         "percentile": null,
         "axis": "智力",
-        "sampleSize": 73,
+        "sampleSize": 75,
         "above": null,
         "below": null,
         "frontierGap": null,
         "frontierPct": null,
         "dist": {
-          "p50": 35,
-          "p75": 50,
+          "p50": 36,
+          "p75": 52,
           "p90": 59,
           "max": 65
         }
@@ -1084,9 +1033,9 @@
         "大参数",
         "官方免费层"
       ],
-      "upstreamCount": 21,
-      "uptime1d": 99.72,
-      "uptime30m": 99.83,
+      "upstreamCount": 23,
+      "uptime1d": 99.66,
+      "uptime30m": 100,
       "providers": [
         "AkashML",
         "Amazon Bedrock",
@@ -1097,17 +1046,19 @@
         "Featherless",
         "Friendli",
         "Inferact vLLM",
+        "InferenceNet",
         "Inworld",
         "KT",
         "Modal",
         "ModelRun",
         "NextBit",
+        "OpenInference",
         "Parasail",
         "PrimeIntellect",
-        "SambaNova",
         "SiliconFlow"
       ],
       "quantizations": [
+        "bf16",
         "fp4",
         "fp8",
         "nvfp4",
@@ -1147,14 +1098,14 @@
         "value": null,
         "percentile": null,
         "axis": "智力",
-        "sampleSize": 73,
+        "sampleSize": 75,
         "above": null,
         "below": null,
         "frontierGap": null,
         "frontierPct": null,
         "dist": {
-          "p50": 35,
-          "p75": 50,
+          "p50": 36,
+          "p75": 52,
           "p90": 59,
           "max": 65
         }

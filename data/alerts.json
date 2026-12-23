@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-22T13:43:25.659Z",
+  "generatedAt": "2026-12-23T03:43:11.927Z",
   "items": [
+    {
+      "id": "20261223-114304|scaledown/toolcall-fast:free",
+      "at": "2026-12-23T11:43:04.4063232+08:00",
+      "type": "removed",
+      "modelId": "scaledown/toolcall-fast:free",
+      "name": "scaledown/toolcall-fast:free",
+      "kindText": "",
+      "score": 0,
+      "tier": "",
+      "tierText": "",
+      "contextText": "",
+      "nominalText": "",
+      "tags": []
+    },
     {
       "id": "20261222-214304|particle-ai/particle-1:free",
       "at": "2026-12-22T21:43:04.4794173+08:00",
