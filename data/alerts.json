@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T03:43:11.927Z",
+  "generatedAt": "2026-12-23T05:43:10.945Z",
   "items": [
     {
       "id": "20261223-114304|scaledown/toolcall-fast:free",
@@ -369,28 +369,6 @@
       "contextText": "",
       "nominalText": "",
       "tags": []
-    },
-    {
-      "id": "20261123-130303|dots-studio/dots-3-note-preview:free",
-      "at": "2026-11-23T13:03:03.9455725+08:00",
-      "type": "new",
-      "modelId": "dots-studio/dots-3-note-preview:free",
-      "name": "Dots Studio: Dots3-Note Preview (free)",
-      "kindText": "官方免费层",
-      "score": 24.1,
-      "tier": "?",
-      "tierText": "OpenRouter 未提供智力基准",
-      "contextText": "512K",
-      "nominalText": "512K",
-      "tags": [
-        "标称长上下文",
-        "图片输入",
-        "工具调用",
-        "结构化输出",
-        "自带推理",
-        "无可用上游",
-        "官方免费层"
-      ]
     }
   ]
 }
