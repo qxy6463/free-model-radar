@@ -1,8 +1,8 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-24T09:43:14.679Z",
-  "checkedAt": "2026-12-24T17:43:05.3179900+08:00",
-  "totalModels": 490,
+  "generatedAt": "2026-12-24T13:43:12.213Z",
+  "checkedAt": "2026-12-24T21:43:04.1871140+08:00",
+  "totalModels": 489,
   "freeCount": 15,
   "anchorsResolved": 5,
   "skippedNonText": [
@@ -61,7 +61,7 @@
         "frontierGap": null,
         "frontierPct": null,
         "dist": {
-          "p50": 36,
+          "p50": 37,
           "p75": 52,
           "p90": 59,
           "max": 65
@@ -128,7 +128,7 @@
         "frontierGap": null,
         "frontierPct": null,
         "dist": {
-          "p50": 36,
+          "p50": 37,
           "p75": 52,
           "p90": 59,
           "max": 65
@@ -189,7 +189,7 @@
         "frontierGap": null,
         "frontierPct": null,
         "dist": {
-          "p50": 36,
+          "p50": 37,
           "p75": 52,
           "p90": 59,
           "max": 65
@@ -250,7 +250,7 @@
         "frontierGap": null,
         "frontierPct": null,
         "dist": {
-          "p50": 36,
+          "p50": 37,
           "p75": 52,
           "p90": 59,
           "max": 65
@@ -309,7 +309,7 @@
         "frontierGap": null,
         "frontierPct": null,
         "dist": {
-          "p50": 36,
+          "p50": 37,
           "p75": 52,
           "p90": 59,
           "max": 65
@@ -384,7 +384,7 @@
         "frontierGap": null,
         "frontierPct": null,
         "dist": {
-          "p50": 36,
+          "p50": 37,
           "p75": 52,
           "p90": 59,
           "max": 65
@@ -458,7 +458,7 @@
         "frontierGap": -42,
         "frontierPct": 24,
         "dist": {
-          "p50": 36,
+          "p50": 37,
           "p75": 52,
           "p90": 59,
           "max": 65
@@ -543,7 +543,7 @@
         "frontierGap": null,
         "frontierPct": null,
         "dist": {
-          "p50": 36,
+          "p50": 37,
           "p75": 52,
           "p90": 59,
           "max": 65
@@ -609,7 +609,7 @@
         "frontierGap": null,
         "frontierPct": null,
         "dist": {
-          "p50": 36,
+          "p50": 37,
           "p75": 52,
           "p90": 59,
           "max": 65
@@ -708,7 +708,7 @@
         "frontierGap": null,
         "frontierPct": null,
         "dist": {
-          "p50": 36,
+          "p50": 37,
           "p75": 52,
           "p90": 59,
           "max": 65
@@ -780,7 +780,7 @@
         "frontierGap": null,
         "frontierPct": null,
         "dist": {
-          "p50": 36,
+          "p50": 37,
           "p75": 52,
           "p90": 59,
           "max": 65
@@ -854,7 +854,7 @@
         "frontierGap": null,
         "frontierPct": null,
         "dist": {
-          "p50": 36,
+          "p50": 37,
           "p75": 52,
           "p90": 59,
           "max": 65
@@ -919,7 +919,7 @@
         "frontierGap": null,
         "frontierPct": null,
         "dist": {
-          "p50": 36,
+          "p50": 37,
           "p75": 52,
           "p90": 59,
           "max": 65
@@ -1008,7 +1008,7 @@
         "frontierGap": null,
         "frontierPct": null,
         "dist": {
-          "p50": 36,
+          "p50": 37,
           "p75": 52,
           "p90": 59,
           "max": 65
@@ -1099,7 +1099,7 @@
         "frontierGap": null,
         "frontierPct": null,
         "dist": {
-          "p50": 36,
+          "p50": 37,
           "p75": 52,
           "p90": 59,
           "max": 65
