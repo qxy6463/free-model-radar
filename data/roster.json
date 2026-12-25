@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-24T13:43:12.213Z",
-  "checkedAt": "2026-12-24T21:43:04.1871140+08:00",
+  "generatedAt": "2026-12-25T01:43:19.433Z",
+  "checkedAt": "2026-12-25T09:43:05.1626035+08:00",
   "totalModels": 489,
   "freeCount": 15,
   "anchorsResolved": 5,
@@ -328,7 +328,7 @@
         "官方免费层"
       ],
       "upstreamCount": 1,
-      "uptime1d": 97.45,
+      "uptime1d": 100,
       "uptime30m": 100,
       "providers": [
         "Liquid"
@@ -483,14 +483,14 @@
       ],
       "upstreamCount": 9,
       "uptime1d": 99.85,
-      "uptime30m": 100,
+      "uptime30m": 99.31,
       "providers": [
         "BaseTen",
         "CoreWeave",
         "Crusoe",
         "Darkbloom",
         "DeepInfra",
-        "Nebius",
+        "PrimaLabs",
         "River",
         "Together"
       ],
@@ -627,9 +627,9 @@
         "可调推理档",
         "官方免费层"
       ],
-      "upstreamCount": 51,
-      "uptime1d": 97.76,
-      "uptime30m": 99.92,
+      "upstreamCount": 47,
+      "uptime1d": 99.83,
+      "uptime30m": 100,
       "providers": [
         "AkashML",
         "Alibaba",
@@ -638,7 +638,6 @@
         "Cloudflare",
         "Cohere",
         "CoreWeave",
-        "Crusoe",
         "Decart",
         "DeepInfra",
         "DigitalOcean",
@@ -650,7 +649,6 @@
         "Mistral",
         "Modal",
         "ModelRun",
-        "Nebius",
         "Parasail",
         "Pearl Research",
         "Reka",
@@ -658,7 +656,6 @@
         "Sail Research",
         "SambaNova",
         "SiliconFlow",
-        "Tenstorrent",
         "Together",
         "Wafer",
         "Z.AI"
@@ -724,18 +721,20 @@
         "自带推理",
         "官方免费层"
       ],
-      "upstreamCount": 3,
-      "uptime1d": 99.2,
+      "upstreamCount": 5,
+      "uptime1d": 99.7,
       "uptime30m": 100,
       "providers": [
         "CoreWeave",
         "Darkbloom",
-        "DeepInfra"
+        "DeepInfra",
+        "Fireworks"
       ],
       "quantizations": [
         "bf16",
         "fp4",
-        "int4"
+        "int4",
+        "unknown"
       ],
       "implicitCaching": true,
       "modelCreatedAt": "2026-08-11"
@@ -799,7 +798,7 @@
         "官方免费层"
       ],
       "upstreamCount": 7,
-      "uptime1d": 98.39,
+      "uptime1d": 98.15,
       "uptime30m": 100,
       "providers": [
         "BaseTen",
@@ -939,7 +938,7 @@
         "官方免费层"
       ],
       "upstreamCount": 16,
-      "uptime1d": 99.84,
+      "uptime1d": 99.88,
       "uptime30m": 100,
       "providers": [
         "AkashML",
@@ -1029,8 +1028,8 @@
         "官方免费层"
       ],
       "upstreamCount": 22,
-      "uptime1d": 99.25,
-      "uptime30m": 99.67,
+      "uptime1d": 99.2,
+      "uptime30m": 100,
       "providers": [
         "AkashML",
         "Amazon Bedrock",
