@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T09:30:03.485Z",
-  "changeKey": "23162b20b2d05414c7b75d07c042fc33feb2705fdd58c8fcc10934af09fd6812",
+  "generatedAt": "2026-12-28T09:43:10.386Z",
+  "changeKey": "aaf0247ffc59a32efe8349bfb774987b82f2cfceed404c9a7917a50f526383c4",
   "source": "https://openrouter.ai/api/v1/models + /endpoints（均为匿名公开接口）",
   "note": "数据由本机每 2 小时巡检生成并推送。已读状态保存在各自浏览器本地，不随站点同步。",
   "eventCount": 59
