@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T13:43:26.198Z",
+  "generatedAt": "2026-12-28T01:43:12.152Z",
   "items": [
     {
       "id": "20261223-114304|scaledown/toolcall-fast:free",
@@ -334,20 +334,6 @@
       "type": "removed",
       "modelId": "particle-ai/particle-1:free",
       "name": "particle-ai/particle-1:free",
-      "kindText": "",
-      "score": 0,
-      "tier": "",
-      "tierText": "",
-      "contextText": "",
-      "nominalText": "",
-      "tags": []
-    },
-    {
-      "id": "20261127-214304|inclusionai/ling-3.2-flash:free",
-      "at": "2026-11-27T21:43:04.3191893+08:00",
-      "type": "removed",
-      "modelId": "inclusionai/ling-3.2-flash:free",
-      "name": "inclusionai/ling-3.2-flash:free",
       "kindText": "",
       "score": 0,
       "tier": "",
